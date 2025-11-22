@@ -1,0 +1,44 @@
+[09/27 00:33:23      0s] 
+[09/27 00:33:23      0s] Cadence Innovus(TM) Implementation System.
+[09/27 00:33:23      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[09/27 00:33:23      0s] 
+[09/27 00:33:23      0s] Version:	v23.14-s088_1, built Fri Feb 28 12:25:44 PST 2025
+[09/27 00:33:23      0s] Options:	
+[09/27 00:33:23      0s] Date:		Sat Sep 27 00:33:23 2025
+[09/27 00:33:23      0s] Host:		raindrop (x86_64 w/Linux 5.14.0-570.44.1.el9_6.x86_64) (4cores*8cpus*Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 8192KB)
+[09/27 00:33:23      0s] OS:		Red Hat Enterprise Linux 9.6 (Plow)
+[09/27 00:33:23      0s] 
+[09/27 00:33:23      0s] License:
+[09/27 00:33:24      0s] 		[00:33:24.286561] Configured Lic search path (23.02-s006): /home/kevinlevin/cadence/license.dat
+
+[09/27 00:33:24      0s] 		invs	Innovus Implementation System	23.1	checkout succeeded
+[09/27 00:33:24      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[09/27 00:33:37     26s] Memory management switch to non-aggressive memory release mode.
+[09/27 00:33:37     26s] 
+[09/27 00:33:37     26s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[09/27 00:33:37     26s] 
+[09/27 00:33:39     31s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v23.14-s088_1 (64bit) 02/28/2025 12:25 (Linux 3.10.0-693.el7.x86_64)
+[09/27 00:33:43     38s] @(#)CDS: NanoRoute 23.14-s088_1 NR250219-0822/23_14-UB (database version 18.20.661) {superthreading v2.20}
+[09/27 00:33:43     38s] @(#)CDS: AAE 23.14-s018 (64bit) 02/28/2025 (Linux 3.10.0-693.el7.x86_64)
+[09/27 00:33:43     38s] @(#)CDS: CTE 23.14-s036_1 () Feb 22 2025 01:17:26 ( )
+[09/27 00:33:43     38s] @(#)CDS: SYNTECH 23.14-s010_1 () Feb 19 2025 23:56:49 ( )
+[09/27 00:33:43     38s] @(#)CDS: CPE v23.14-s082
+[09/27 00:33:43     38s] @(#)CDS: IQuantus/TQuantus 23.1.1-s336 (64bit) Mon Jan 20 22:11:00 PST 2025 (Linux 3.10.0-693.el7.x86_64)
+[09/27 00:33:43     38s] @(#)CDS: OA 22.61-p020 Fri Nov  1 12:14:48 2024
+[09/27 00:33:43     38s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[09/27 00:33:43     38s] @(#)CDS: RCDB 11.15.0
+[09/27 00:33:43     38s] @(#)CDS: STYLUS 23.16-e002_1 (01/09/2025 16:47 PST)
+[09/27 00:33:43     38s] @(#)CDS: IntegrityPlanner-23.14-17034 (23.14) (2025-02-20 15:50:05+0800)
+[09/27 00:33:43     38s] @(#)CDS: SYNTHESIS_ENGINE 23.14-s090
+[09/27 00:33:43     38s] Create and set the environment variable TMPDIR to /home/kevinlevin/Projects/RISC-V/innovus/innovus_temp_56693_6a040e1a-2dce-4906-96c1-be178c7ccade_raindrop_kevinlevin_xiLDTL.
+
+[09/27 00:33:43     38s] Change the soft stacksize limit to 0.2%RAM (46 mbytes). Set global soft_stack_size_limit to change the value.
+[09/27 00:33:45     41s] Info: Process UID = 56693 / 6a040e1a-2dce-4906-96c1-be178c7ccade / pdwAD53AkT
+[09/27 00:33:45     41s] 
+[09/27 00:33:45     41s] **INFO:  MMMC transition support version v31-84 
+[09/27 00:33:45     41s] 
+[09/27 00:33:45     41s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[09/27 00:33:45     41s] <CMD> suppressMessage ENCEXT-2799
+[09/27 00:33:45     41s] <CMD> getVersion
+[09/27 00:33:45     41s] [INFO] Loading PVS 22.20 fill procedures
+[09/27 00:33:46     41s] <CMD> win

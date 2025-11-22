@@ -1,0 +1,429 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.14-s088_1, built Fri Feb 28 12:25:44 PST 2025
+Options:	
+Date:		Sat Sep 27 13:24:29 2025
+Host:		raindrop (x86_64 w/Linux 5.14.0-570.44.1.el9_6.x86_64) (4cores*8cpus*Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 8192KB)
+OS:		Red Hat Enterprise Linux 9.6 (Plow)
+
+License:
+		[13:24:29.286633] Configured Lic search path (23.02-s006): /home/kevinlevin/cadence/license.dat
+
+		invs	Innovus Implementation System	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (46 mbytes). Set global soft_stack_size_limit to change the value.
+Info: Process UID = 98115 / e76d9d76-5e82-4651-9e7d-85d62b2485fb / Mgwcd67dVL
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+[INFO] Loading PVS 22.20 fill procedures
+<CMD> win
+<CMD> set init_lef_file {  ../techlef/asap7_tech_4x_201209.lef  ../lef/scaled/asap7sc7p5t_28_L_4x_220121a.lef  ../lef/scaled/asap7sc7p5t_28_SL_4x_220121a.lef  }
+<CMD> set init_verilog ../db/picosoc_v21.v
+<CMD> set init_design_netlisttype Verilog
+<CMD> set init_design_settop 1
+<CMD> set init_top_cell picosoc
+<CMD> init_design
+
+Loading LEF file ../techlef/asap7_tech_4x_201209.lef ...
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_L_4x_220121a.lef ...
+Set DBUPerIGU to M1 pitch 576.
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_SL_4x_220121a.lef ...
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+*** End library_loading (cpu=0.00min, real=0.00min, mem=0.0M, fe_cpu=0.65min, fe_real=1.55min, fe_mem=1796.1M) ***
+#% Begin Load netlist data ... (date=09/27 13:26:02, mem=1923.1M)
+*** Begin netlist parsing (mem=1796.1M) ***
+Created 0 new cells from 0 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '../db/picosoc_v21.v'
+
+*** Memory Usage v#2 (Current mem = 1821.070M, initial mem = 847.773M) ***
+*** End netlist parsing (cpu=0:00:00.3, real=0:00:00.0, mem=1821.1M) ***
+#% End Load netlist data ... (date=09/27 13:26:02, total cpu=0:00:00.3, real=0:00:00.0, peak res=1950.5M, current mem=1950.1M)
+Set top cell to picosoc.
+Hooked 0 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell picosoc ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+Set DBUPerIGU to techSite asap7sc7p5t width 864.
+** info: there are 425 modules.
+** info: there are 49947 stdCell insts.
+** info: there are 49947 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1887.484M, initial mem = 847.773M) ***
+Start create_tracks
+**WARN: (IMPSYT-7328):	The design has been initialized in physical-only mode because the init_mmmc_file global variable was not defined. Timing analysis will not be possible within this session. You can only use commands that do not depend on timing data. If you need to use timing, you need to restart with an init_mmmc_file to define the timing setup, or you can save this design and use restoreDesign -mmmc_file <viewDef.tcl> to add the timing setup information.
+Extraction setup Started for TopCell picosoc 
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPSYT-7328          1  The design has been initialized in physi...
+*** Message Summary: 1 warning(s), 0 error(s)
+
+invalid command name "read_def"
+invalid command name "read_def"
+<CMD> init_design
+**ERROR: (IMPSYT-7329):	Cannot load design with init_design, after design is already in memory.  This command is skipped.
+
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> zoomBox -253.98550 -182.71500 801.42175 539.45225
+invalid command name "read_def"
+<CMD> defIn ../db/picosoc_v21.def
+Reading DEF file '../db/picosoc_v21.def', current time is Sat Sep 27 13:27:07 2025 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+Start create_tracks
+--- DIEAREA (0 0) (4369760 4369760)
+**ERROR: (IMPDF-25):	Line 2043: OffMGrid: Track start value (13624) is not on Manufacturing Grid.
+**ERROR: (IMPDF-25):	Line 2049: OffMGrid: Track start value (10216) is not on Manufacturing Grid.
+**ERROR: (IMPDF-25):	Line 2050: OffMGrid: Track start value (9304) is not on Manufacturing Grid.
+**WARN: (IMPDF-315):	Via 'VIA9Pad' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA89' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA78' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA67' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA56' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA45' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA34' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA23' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-315):	Via 'VIA12' is already defined in LEF file, DEF via is ignored.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14598_CTS_207' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14597_CTS_206' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14596_CTS_189' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14595_CTS_62' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14594_CTS_99' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14593_CTS_99' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14592_CTS_57' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14591_CTS_190' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14590_CTS_191' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14589_CTS_201' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14588_CTS_180' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14587_CTS_122' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14586_CTS_178' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14585_CTS_178' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14584_CTS_193' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14583_CTS_206' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14582_CTS_134' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14581_CTS_134' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14580_CTS_133' is ignored because the status of the instance is not FIXED.
+**WARN: (IMPDF-228):	The value of the property 'FE_SOFT_FIXED' on instance
+'FE_USKC14579_CTS_207' is ignored because the status of the instance is not FIXED.
+**WARN: (EMS-27):	Message (IMPDF-228) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+defIn read 10000 lines...
+defIn read 20000 lines...
+defIn read 30000 lines...
+defIn read 40000 lines...
+defIn read 50000 lines...
+defIn read 60000 lines...
+defIn read 70000 lines...
+defIn read 80000 lines...
+defIn read 90000 lines...
+defIn read 100000 lines...
+defIn read 110000 lines...
+defIn read 120000 lines...
+defIn read 130000 lines...
+defIn read 140000 lines...
+defIn read 150000 lines...
+defIn read 160000 lines...
+defIn read 170000 lines...
+defIn read 180000 lines...
+defIn read 190000 lines...
+defIn read 200000 lines...
+defIn read 210000 lines...
+defIn read 220000 lines...
+defIn read 230000 lines...
+defIn read 240000 lines...
+defIn read 250000 lines...
+defIn read 260000 lines...
+defIn read 270000 lines...
+defIn read 280000 lines...
+defIn read 290000 lines...
+defIn read 300000 lines...
+defIn read 310000 lines...
+defIn read 320000 lines...
+defIn read 330000 lines...
+defIn read 340000 lines...
+defIn read 350000 lines...
+defIn read 360000 lines...
+defIn read 370000 lines...
+defIn read 380000 lines...
+defIn read 390000 lines...
+defIn read 400000 lines...
+defIn read 410000 lines...
+defIn read 420000 lines...
+defIn read 430000 lines...
+defIn read 440000 lines...
+defIn read 450000 lines...
+defIn read 460000 lines...
+defIn read 470000 lines...
+defIn read 480000 lines...
+defIn read 490000 lines...
+defIn read 500000 lines...
+defIn read 510000 lines...
+defIn read 520000 lines...
+defIn read 530000 lines...
+defIn read 540000 lines...
+defIn read 550000 lines...
+defIn read 560000 lines...
+defIn read 570000 lines...
+defIn read 580000 lines...
+defIn read 590000 lines...
+defIn read 600000 lines...
+defIn read 610000 lines...
+defIn read 620000 lines...
+defIn read 630000 lines...
+defIn read 640000 lines...
+defIn read 650000 lines...
+defIn read 660000 lines...
+defIn read 670000 lines...
+defIn read 680000 lines...
+defIn read 690000 lines...
+defIn read 700000 lines...
+defIn read 710000 lines...
+defIn read 720000 lines...
+defIn read 730000 lines...
+defIn read 740000 lines...
+defIn read 750000 lines...
+defIn read 760000 lines...
+defIn read 770000 lines...
+defIn read 780000 lines...
+Extracting standard cell pins and blockage ...... 
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Pin and blockage extraction finished
+Extracting macro/IO cell pins and blockage ...... 
+Pin and blockage extraction finished
+defIn read 790000 lines...
+defIn read 800000 lines...
+defIn read 810000 lines...
+defIn read 820000 lines...
+defIn read 830000 lines...
+defIn read 840000 lines...
+defIn read 850000 lines...
+defIn read 860000 lines...
+defIn read 870000 lines...
+defIn read 880000 lines...
+defIn read 890000 lines...
+defIn read 900000 lines...
+defIn read 910000 lines...
+defIn read 920000 lines...
+defIn read 930000 lines...
+defIn read 940000 lines...
+defIn read 950000 lines...
+defIn read 960000 lines...
+defIn read 970000 lines...
+defIn read 980000 lines...
+defIn read 990000 lines...
+defIn read 1000000 lines...
+defIn read 1100000 lines...
+defIn read 1200000 lines...
+defIn read 1300000 lines...
+defIn read 1400000 lines...
+DEF file '../db/picosoc_v21.def' is parsed, current time is Sat Sep 27 13:27:11 2025.
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Updating the floorplan ...
+<CMD> zoomBox -346.18175 -317.12175 1372.37250 858.80700
+<CMD> zoomBox -388.34600 -378.58950 1633.48300 1004.85625
+<CMD> zoomBox -436.75525 -449.41050 1941.86725 1178.17300
+<CMD> zoomBox 269.80125 46.70275 1511.45775 896.31200
+<CMD> zoomBox 699.04625 348.09975 1249.97650 725.07625
+<CMD> zoomBox 889.50450 481.83150 1133.95550 649.09825
+<CMD> zoomBox 974.01175 541.16900 1082.47625 615.38625
+<CMD> zoomBox 984.12250 548.26825 1076.31725 611.35300
+<CMD> zoomBox 974.01175 541.16900 1082.47625 615.38625
+<CMD> zoomBox 889.50350 481.83100 1133.95575 649.09850
+<CMD> zoomBox 750.39950 384.15800 1218.69300 704.59000
+<CMD> zoomBox 483.91950 197.04725 1381.02350 810.89475
+<CMD> zoomBox 133.62600 -48.91375 1594.41000 950.63450
+<CMD> zoomBox -697.62500 -632.58200 2100.77850 1282.23850
+<CMD> zoomBox -202.18150 -38.04950 1039.48500 811.56650
+<CMD> gui_select -rect {-53.47275 647.25875 20.36175 485.03100}
+<CMD> zoomBox -309.99550 -360.18425 1711.85100 1023.27350
+<CMD> deselectAll
+<CMD> gui_select -rect {1274.96950 826.84625 1087.00900 603.32550}
+<CMD> deselectAll
+<CMD> zoomBox 492.58450 198.41875 1389.68875 812.26650
+<CMD> zoomBox 848.69375 446.27400 1246.74375 718.64150
+<CMD> zoomBox 1002.55675 564.42250 1152.68150 667.14600
+<CMD> zoomBox 1054.38525 604.22050 1120.99675 649.79975
+<CMD> zoomBox 1065.91875 613.18400 1114.04575 646.11500
+<CMD> gui_select -rect {1097.51975 637.77125 1091.87675 631.64475}
+<CMD> zoomBox 1029.28025 586.29875 1137.74675 660.51750
+<CMD> zoomBox 968.97200 542.04500 1176.75975 684.22475
+<CMD> zoomBox 853.44025 457.26875 1251.49650 729.64050
+<CMD> deselectAll
+<CMD> zoomBox 514.88050 238.24975 1411.99900 852.10725
+<CMD> zoomBox 132.47800 -9.13175 1593.28625 990.43300
+<CMD> zoomBox -520.73425 -400.08325 1857.94825 1227.54125
+<CMD> zoomBox -2737.16900 -1870.41000 6052.05250 2419.24925
+<CMD> zoomBox -1358.05450 -806.88625 3229.97425 1432.34275
+<CMD> zoomBox -642.35900 -144.53250 2175.26475 1230.63425
+<CMD> setLayerPreference node_cell -isVisible 1
+<CMD> setLayerPreference node_blockage -isVisible 1
+<CMD> setLayerPreference node_row -isVisible 1
+<CMD> setLayerPreference node_floorplan -isVisible 1
+<CMD> setLayerPreference node_power -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> zoomBox -396.99450 -32.95325 1997.98575 1135.93850
+<CMD> zoomBox -188.43475 61.88925 1847.29850 1055.44725
+<CMD> zoomBox 287.39050 279.16575 1537.58550 889.33475
+<CMD> zoomBox 743.99500 472.73925 1298.71350 743.47475
+<CMD> zoomBox 911.62825 533.99000 1201.19575 675.31600
+<CMD> zoomBox 986.93375 568.84800 1138.09000 642.62125
+<CMD> zoomBox 1032.16675 586.29775 1124.99600 631.60400
+<CMD> zoomBox 1020.35150 581.58175 1129.56275 634.88325
+<CMD> zoomBox 1036.30800 592.57975 1103.37750 625.31375
+<CMD> zoomBox 1046.05175 600.09650 1081.06300 617.18400
+<CMD> zoomBox 1047.64800 601.32775 1077.40750 615.85225
+<CMD> zoomBox 1052.02675 604.71875 1067.56175 612.30075
+<CMD> zoomBox 1054.31250 606.48900 1062.42225 610.44700
+<CMD> zoomBox 1055.00525 607.02525 1060.86450 609.88500
+<CMD> zoomBox 1056.00825 607.80225 1058.60850 609.07125
+<CMD> zoomBox 1056.39025 608.09825 1057.74825 608.76100
+<CMD> selectWire 1056.7000 608.3560 1059.4720 608.4280 2 FE_RN_5127_0
+<CMD> zoomBox 1055.95500 607.80800 1058.55675 609.07775
+<CMD> zoomBox 1055.38325 607.42650 1059.62050 609.49450
+<CMD> zoomBox 1054.81425 607.04675 1060.67925 609.90925
+<CMD> zoomBox 1054.45250 606.80550 1061.35250 610.17300
+<CMD> zoomBox 1053.52625 606.18725 1063.07625 610.84825
+<CMD> zoomBox 1052.24300 605.33275 1065.46125 611.78400
+<CMD> zoomBox 1050.46375 604.15300 1068.75925 613.08225
+<CMD> zoomBox 1047.99800 602.52050 1073.32075 614.87950
+<CMD> zoomBox 1044.58550 600.26125 1079.63425 617.36700
+<CMD> zoomBox 1042.41275 598.82700 1083.64650 618.95150
+<CMD> zoomBox 1036.82175 595.17225 1093.89275 623.02625
+<CMD> zoomBox 1029.08325 590.11800 1108.07475 628.67050
+<CMD> zoomBox 1018.37275 583.12250 1127.70375 636.48250
+<CMD> zoomBox 962.11475 565.04625 1140.14250 651.93425
+<CMD> zoomBox 829.45000 522.84475 1170.49550 689.29500
+<CMD> zoomBox 655.17050 467.48075 1210.50625 738.51750
+<CMD> zoomBox 481.70000 412.37400 1250.33125 787.51150
+<CMD> zoomBox -301.41350 164.31875 1430.88825 1009.78425
+<CMD> zoomBox -841.79850 -6.71300 1555.85150 1163.48175
+<CMD> zoomBox -1589.15225 -243.03525 1729.39450 1376.61150
+<CMD> deselectAll
+<CMD> gui_select -rect {1265.40325 775.72825 1099.69200 418.36850}
+<CMD> zoomBox -1726.51975 -543.82150 1075.05075 1373.16600
+<CMD> zoomBox -2078.88050 -1246.39475 3288.04850 2425.95125
+<CMD> zoomBox -2362.01400 -1810.93450 5066.26200 3271.89750
+<CMD> zoomBox -842.42300 -683.87975 3035.18400 1969.39075
+<CMD> zoomBox -381.90850 -342.32400 2419.66275 1574.66400
+<CMD> zoomBox -210.15400 -205.06125 2171.18175 1424.37875
+<CMD> zoomBox 69.46750 120.02075 1312.54000 970.59875
+<CMD> zoomBox 114.75525 173.11650 1171.36700 896.10800
+<CMD> zoomBox 266.88125 377.05350 665.38200 649.72950
+<CMD> zoomBox 140.92975 198.37875 1039.05050 812.92200
+<CMD> zoomBox -2.27725 -3.90650 1460.16275 996.77475
+<CMD> zoomBox -237.77425 -335.60350 2143.56550 1293.83925
+<CMD> zoomBox -623.74775 -875.71600 3253.86625 1777.55925
+<CMD> gui_select -rect {-169.08625 663.63825 -6.70700 371.35575}
+<CMD> zoomBox -317.94000 -229.94900 1706.19875 1155.07725
+<CMD> zoomBox -267.84525 -124.16500 1452.67300 1053.10750
+<CMD> zoomBox -113.13650 219.16675 650.26725 741.52925
+<CMD> gui_select -rect {-33.85500 614.29525 14.73675 465.96225}
+<CMD> zoomBox -150.70875 118.97400 905.90550 841.96725
+<CMD> zoomBox -237.45025 -108.56800 1483.06975 1068.70575
+<CMD> zoomBox -679.73275 -419.88500 2616.24325 1835.40175
+<CMD> deselectAll
+<CMD> zoomBox -2929.35525 -1594.12900 7422.46900 3458.17250
+<CMD> zoomBox -1319.02975 -546.41725 3274.13025 1695.31600
+<CMD> zoomBox -671.02825 -86.96700 2149.74675 1289.73775
+<CMD> zoomBox -514.12800 17.75575 1883.53075 1187.95475
+<CMD> zoomBox -673.96775 -86.96700 2146.80725 1289.73775
+<CMD> zoomBox -523.68150 -70.24800 1873.97725 1099.95100
+<CMD> zoomBox -674.88625 -88.06925 2145.88875 1288.63550
+<CMD> zoomBox 72.34100 184.16550 1804.64975 1029.63450
+<CMD> zoomBox 482.46925 330.63075 1546.32375 849.85450
+<CMD> zoomBox 399.89025 271.44775 1651.48375 882.29925
+<CMD> zoomBox 466.41000 279.02900 1530.26450 798.25275
+<CMD> zoomBox 524.82275 344.57875 1429.09900 785.91900
+<CMD> zoomBox 468.41950 285.12675 1532.27400 804.35050
+<CMD> selectWire 994.1400 681.8360 1011.6920 681.9640 6 FE_OFN513_n_11028
+<CMD> deselectAll
+<CMD> selectInst g174890
+<CMD> deselectAll
+<CMD> selectWire 993.4480 572.8600 994.8160 572.9320 2 CTS_116
+<CMD> deselectAll
+<CMD> selectInst WELLTAP_162500
+<CMD> deselectAll
+<CMD> selectInst WELLTAP_168140
+<CMD> deselectAll
+<CMD> selectWire 1001.5000 556.2640 1003.6120 556.3600 4 cpu_sra_1245_79_n_68
+<CMD> deselectAll
+<CMD> selectInst FE_OFC9618_FE_RN_4834_0
+<CMD> deselectAll
+<CMD> selectInst {cpu_decoded_imm_reg[28]}
+<CMD> deselectAll
+<CMD> selectWire 934.6840 461.0320 942.5560 461.1280 4 CTS_15
+<CMD> deselectAll
+<CMD> selectWire 965.6560 431.5240 976.3840 431.5960 2 {cpu_decoded_imm_j[6]}
+<CMD> deselectAll
+<CMD> selectInst {cpu_cpuregs_regs_reg[4][5]}
+<CMD> deselectAll
+<CMD> selectVia 1043.4160 407.9440 1044.3520 408.0160 3 VDD
+<CMD> deselectAll
+<CMD> selectInst FE_RC_7031_0
+<CMD> deselectAll
+<CMD> selectInst {cpu_decoded_imm_j_reg[18]}
+<CMD> deselectAll
+<CMD> selectInst {cpu_mem_rdata_q_reg[25]}
+<CMD> deselectAll
+<CMD> selectWire 961.0120 423.2440 964.0000 423.3160 2 FE_RN_8704_0
+<CMD> deselectAll
+<CMD> selectWire 994.7080 421.3720 995.3920 421.4440 2 {cpu_reg_pc[3]}
+<CMD> deselectAll
+<CMD> selectWire 1004.6440 487.3960 1006.0120 487.4680 2 FE_RN_1236_0
+<CMD> deselectAll
+<CMD> selectWire 975.8800 485.0920 980.9560 485.1640 2 FE_OCPN32272_cpu_mem_rdata_q_28
+<CMD> deselectAll
+<CMD> selectWire 983.1400 549.7360 1003.1080 549.8320 4 {cpu_pcpi_insn[12]_9016}
+<CMD> deselectAll
+<CMD> selectInst FE_RC_20632_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_13617_0
+<CMD> deselectAll
+<CMD> selectWire 1028.2040 476.7800 1028.3320 522.9880 7 FE_OFN445_cpu_reg_op2_19__9157
+<CMD> zoomBox 208.20475 158.80050 1680.66800 877.44950
+<CMD> zoomBox 40.08875 77.56325 1772.39850 923.03275
+<CMD> zoomBox -157.69500 -18.01000 1880.31650 976.66000
+<CMD> zoomBox -986.18825 -414.06525 2332.37350 1205.58875
+<CMD> zoomBox -767.44850 -185.81525 2053.32900 1190.89075
+<CMD> zoomBox -582.25450 -0.62125 1815.40625 1169.57875
+<CMD> zoomBox -767.44850 -185.81525 2053.32900 1190.89075

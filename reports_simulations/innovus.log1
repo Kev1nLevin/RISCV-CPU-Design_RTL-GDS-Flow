@@ -1,0 +1,2016 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.14-s088_1, built Fri Feb 28 12:25:44 PST 2025
+Options:	-files ../scripts/innovus.tcl 
+Date:		Fri Sep 26 21:33:44 2025
+Host:		raindrop (x86_64 w/Linux 5.14.0-570.44.1.el9_6.x86_64) (4cores*8cpus*Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 8192KB)
+OS:		Red Hat Enterprise Linux 9.6 (Plow)
+
+License:
+		[21:33:49.286641] Configured Lic search path (23.02-s006): /home/kevinlevin/cadence/license.dat
+
+		invs	Innovus Implementation System	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (46 mbytes). Set global soft_stack_size_limit to change the value.
+Info: Process UID = 20063 / aea4c5ff-f232-441d-8263-37197d7ac212 / SqL4QEGyDp
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+[INFO] Loading PVS 22.20 fill procedures
+Sourcing file "../scripts/innovus.tcl" ...
+source ../scripts/innovus.tcl
+<CMD> set init_design_uniquify 1
+<CMD> set init_verilog ../run/netlist.v
+<CMD> set init_design_netlisttype Verilog
+<CMD> set init_design_settop 1
+<CMD> set init_top_cell picosoc
+<CMD> set init_lef_file {../techlef//asap7_tech_4x_201209.lef ../lef/scaled//asap7sc7p5t_28_L_4x_220121a.lef ../lef/scaled//asap7sc7p5t_28_SL_4x_220121a.lef ../lef/scaled//asap7sc7p5t_28_R_4x_220121a.lef}
+<CMD> set fp_core_cntl aspect
+<CMD> set fp_aspect_ratio 1.0000
+<CMD> set extract_shrink_factor 1.0
+<CMD> set init_assign_buffer 0
+<CMD> set init_pwr_net VDD
+<CMD> set init_gnd_net VSS
+<CMD> set init_cpf_file {}
+<CMD> set init_mmmc_file ../scripts/picosoc.mmmc
+<CMD> init_design
+#% Begin Load MMMC data ... (date=09/26 21:34:09, mem=1899.7M)
+#% End Load MMMC data ... (date=09/26 21:34:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=1901.2M, current mem=1901.2M)
+rc_typ_25
+**ERROR: (IMPSYT-16038):	The specified file '../lef/scaled//asap7sc7p5t_28_R_4x_220121a.lef' could not be found. Check your file system, correct the file name.
+
+Loading LEF file ../techlef/asap7_tech_4x_201209.lef ...
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_L_4x_220121a.lef ...
+Set DBUPerIGU to M1 pitch 576.
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_SL_4x_220121a.lef ...
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from ../scripts/picosoc.mmmc
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib' ...
+Read 42 cells in library 'asap7sc7p5t_AO_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_INVBUF_LVT_TT_nldm_220122.lib' ...
+Read 37 cells in library 'asap7sc7p5t_INVBUF_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib' ...
+Read 34 cells in library 'asap7sc7p5t_OA_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib' ...
+Read 33 cells in library 'asap7sc7p5t_SEQ_LVT_TT_nldm_220123' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib' ...
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib, Line 11387)
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib, Line 14287)
+Read 56 cells in library 'asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib' ...
+Read 42 cells in library 'asap7sc7p5t_AO_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_INVBUF_SLVT_TT_nldm_220122.lib' ...
+Read 37 cells in library 'asap7sc7p5t_INVBUF_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib' ...
+Read 34 cells in library 'asap7sc7p5t_OA_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib' ...
+Read 33 cells in library 'asap7sc7p5t_SEQ_SLVT_TT_nldm_220123' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib' ...
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib, Line 11387)
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib, Line 14287)
+Read 56 cells in library 'asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120' 
+*** End library_loading (cpu=0.09min, real=0.10min, mem=154.0M, fe_cpu=0.71min, fe_real=0.52min, fe_mem=1941.8M) ***
+#% Begin Load netlist data ... (date=09/26 21:34:15, mem=1922.8M)
+*** Begin netlist parsing (mem=1941.8M) ***
+Created 404 new cells from 10 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '../run/netlist.v'
+
+*** Memory Usage v#2 (Current mem = 1941.848M, initial mem = 847.773M) ***
+*** End netlist parsing (cpu=0:00:00.2, real=0:00:00.0, mem=1941.8M) ***
+#% End Load netlist data ... (date=09/26 21:34:15, total cpu=0:00:00.3, real=0:00:00.0, peak res=1970.0M, current mem=1970.0M)
+Set top cell to picosoc.
+Hooked 404 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell picosoc ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+Set DBUPerIGU to techSite asap7sc7p5t width 864.
+** info: there are 425 modules.
+** info: there are 34528 stdCell insts.
+** info: there are 34528 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1965.848M, initial mem = 847.773M) ***
+Start create_tracks
+Extraction setup Started for TopCell picosoc 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Importing multi-corner technology file(s) for preRoute extraction...
+../qrc/qrcTechFile_typ03_scaled4xV06
+Generating auto layer map file.
+
+Completed (cpu: 0:00:01.7 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_tc
+    RC-Corner Name        : rc_typ_25
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '../qrc/qrcTechFile_typ03_scaled4xV06'
+Updating RC Grid density data for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '../sdc/picorv32.sdc' ...
+Current (total cpu=0:00:45.7, real=0:00:35.0, peak res=2446.0M, current mem=2446.0M)
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'picorv32' (File ../sdc/picorv32.sdc, Line 5).
+
+**ERROR: (TCLCMD-917):	Cannot find 'designs' that match 'picorv32' (File ../sdc/picorv32.sdc, Line 5).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_ready' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_rdata[*]' (File ../sdc/picorv32.sdc, Line 14).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'mem_ready mem_rdata[*]' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 14).
+
+**ERROR: (TCLNL-312):	set_input_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_valid' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_instr' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_addr[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_wdata[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_wstrb[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'mem_valid mem_instr mem_addr[*] mem_wdata[*] mem_wstrb[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 17).
+
+**ERROR: (TCLNL-312):	set_output_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'irq[*]' (File ../sdc/picorv32.sdc, Line 20).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'irq[*]' (File ../sdc/picorv32.sdc, Line 20).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 20).
+
+**ERROR: (TCLNL-312):	set_input_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 20).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'eoi[*]' (File ../sdc/picorv32.sdc, Line 21).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'eoi[*]' (File ../sdc/picorv32.sdc, Line 21).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 21).
+
+**ERROR: (TCLNL-312):	set_output_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 21).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'trap' (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'trap' (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLNL-305):	set_false_path: empty list of pins passed (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLCMD-1170):	Invalid path description specified for command set_false_path (File ../sdc/picorv32.sdc, Line 24).
+
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_output_delay                                  | 0              | 2              
+set_input_delay                                   | 0              | 2              
+set_false_path                                    | 1              | 1              
+create_clock                                      | 1              | 0              
+get_ports                                         | 7              | 0              
+current_design                                    | 0              | 1              
+------------------------------------------------------------------------------------
+INFO (CTE): Reading of timing constraints file ../sdc/picorv32.sdc completed, with 15 Warnings and 12 Errors.
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2479.2M, current mem=2479.2M)
+Current (total cpu=0:00:45.8, real=0:00:35.0, peak res=2479.2M, current mem=2479.2M)
+Total number of combinational cells: 338
+Total number of sequential cells: 66
+Total number of tristate cells: 0
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFx10_ASAP7_75t_SL BUFx12_ASAP7_75t_SL BUFx12f_ASAP7_75t_SL BUFx16f_ASAP7_75t_SL BUFx24_ASAP7_75t_SL BUFx2_ASAP7_75t_SL BUFx3_ASAP7_75t_SL BUFx4_ASAP7_75t_SL BUFx5_ASAP7_75t_SL BUFx4f_ASAP7_75t_SL BUFx6f_ASAP7_75t_SL BUFx8_ASAP7_75t_SL HB1xp67_ASAP7_75t_SL HB2xp67_ASAP7_75t_SL BUFx10_ASAP7_75t_L BUFx12_ASAP7_75t_L BUFx12f_ASAP7_75t_L BUFx16f_ASAP7_75t_L BUFx24_ASAP7_75t_L BUFx2_ASAP7_75t_L BUFx3_ASAP7_75t_L BUFx4_ASAP7_75t_L BUFx5_ASAP7_75t_L BUFx4f_ASAP7_75t_L BUFx6f_ASAP7_75t_L BUFx8_ASAP7_75t_L HB1xp67_ASAP7_75t_L
+Total number of usable buffers: 27
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CKINVDCx10_ASAP7_75t_SL CKINVDCx12_ASAP7_75t_SL CKINVDCx11_ASAP7_75t_SL CKINVDCx14_ASAP7_75t_SL CKINVDCx16_ASAP7_75t_SL CKINVDCx20_ASAP7_75t_SL CKINVDCx8_ASAP7_75t_SL CKINVDCx5p33_ASAP7_75t_SL CKINVDCx6p67_ASAP7_75t_SL CKINVDCx9p33_ASAP7_75t_SL INVx11_ASAP7_75t_SL INVx13_ASAP7_75t_SL INVx1_ASAP7_75t_SL INVx2_ASAP7_75t_SL INVx3_ASAP7_75t_SL INVx4_ASAP7_75t_SL INVx5_ASAP7_75t_SL INVx6_ASAP7_75t_SL INVx8_ASAP7_75t_SL INVxp67_ASAP7_75t_SL INVxp33_ASAP7_75t_SL CKINVDCx10_ASAP7_75t_L CKINVDCx12_ASAP7_75t_L CKINVDCx11_ASAP7_75t_L CKINVDCx14_ASAP7_75t_L CKINVDCx16_ASAP7_75t_L CKINVDCx20_ASAP7_75t_L CKINVDCx8_ASAP7_75t_L CKINVDCx5p33_ASAP7_75t_L CKINVDCx6p67_ASAP7_75t_L CKINVDCx9p33_ASAP7_75t_L INVx11_ASAP7_75t_L INVx13_ASAP7_75t_L INVx1_ASAP7_75t_L INVx2_ASAP7_75t_L INVx3_ASAP7_75t_L INVx4_ASAP7_75t_L INVx5_ASAP7_75t_L INVx6_ASAP7_75t_L INVx8_ASAP7_75t_L INVxp67_ASAP7_75t_L INVxp33_ASAP7_75t_L
+Total number of usable inverters: 42
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: HB3xp67_ASAP7_75t_SL HB4xp67_ASAP7_75t_SL HB2xp67_ASAP7_75t_L HB3xp67_ASAP7_75t_L HB4xp67_ASAP7_75t_L
+Total number of identified usable delay cells: 5
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=09/26 21:34:19, mem=2481.8M)
+#% End Load MMMC data post ... (date=09/26 21:34:19, total cpu=0:00:00.0, real=0:00:00.0, peak res=2481.8M, current mem=2481.8M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSYT-16038         1  The specified file '%s' could not be fou...
+WARNING   TCLCMD-513          15  The software could not find a matching o...
+ERROR     TCLCMD-917           6  Cannot find '%s' that match '%s'         
+ERROR     TCLCMD-1170          1  Invalid path description specified for c...
+ERROR     TCLNL-305            1  %s: empty list of pins passed            
+ERROR     TCLNL-312            4  %s: Invalid list of pins: '%s'           
+WARNING   TECHLIB-1277         4  The %s '%s' has been defined for %s %s '...
+*** Message Summary: 19 warning(s), 13 error(s)
+
+<CMD> setDesignMode -process 7 -node N7
+##  Process: 7             (User Set)               
+##     Node: N7            (User Set)           
+Applying the recommended capacitance filtering threshold values for 7nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'medium'.
+<CMD> setMultiCpuUsage -localCpu 8
+<CMD> setDesignMode -bottomRoutingLayer 2
+<CMD> setDesignMode -topRoutingLayer 7
+<CMD> globalNetConnect VDD -type pgpin -pin VDD -inst *
+<CMD> globalNetConnect VSS -type pgpin -pin VSS -inst *
+<CMD> floorPlan -site asap7sc7p5t -s 178.2 178.2 6.22 6.22 6.22 6.22 -noSnap
+**WARN: (IMPFP-3300):	FPlan core utilization is greater than 1.
+Start create_tracks
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+<CMD> addWellTap -cell TAPCELL_ASAP7_75t_L -cellInterval 12.960 -inRowOffset 1.296
+Multithreaded Timing Analysis is initialized with 8 threads
+
+Estimated cell power/ground rail width = 0.135 um
+**WARN: (IMPSP-378):	Center of Cell XOR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XOR2x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XNOR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XNOR2x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell TIELOx1_ASAP7_75t_SL's M1(1) Pin 'L' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell TIEHIx1_ASAP7_75t_SL's M1(1) Pin 'H' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx4_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx3_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx2_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx4_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx3_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx2_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR5x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR3x4_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR3x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR2x6_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR2x4_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OAI333xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OAI331xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (EMS-27):	Message (IMPSP-378) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+WARNING (IMPSP-382): Found 304 cells with pin-to-track misalignment. All floorplan's track offset and cell's pin-offsets did not allow any alignment.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AND2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OAI31xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR3x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AND2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (EMS-27):	Message (IMPSP-377) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+For 2475 new insts, Inserted 2475 well-taps <TAPCELL_ASAP7_75t_L> cells (prefix WELLTAP).
+<CMD> add_tracks -snap_m1_track_to_cell_pins
+Start create_tracks
+<CMD> add_tracks -mode replace -offsets {M5 vertical 0}
+Start create_tracks
+<CMD> deleteAllFPObjects
+There is no pin guide defined.
+**WARN: (IMPFP-6001):	NO matching routing blockage found. Nothing deleted. 
+There is no pin blockage which matches the wildcard name [*].
+<CMD> addWellTap -cell TAPCELL_ASAP7_75t_L -cellInterval 12.960 -inRowOffset 1.296
+For 2475 new insts, Inserted 2475 well-taps <TAPCELL_ASAP7_75t_L> cells (prefix WELLTAP).
+<CMD> setPinAssignMode -pinEditInBatch true
+<CMD> editPin -fixOverlap 1 -unit MICRON -spreadDirection clockwise -side Left -layer 3 -spreadType center -spacing 2.0 -pin { clk resetn iomem_ready ser_rx irq_5 irq_6 irq_7  flash_io0_di flash_io1_di flash_io2_di flash_io3_di }
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Successfully spread [11] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2737.6M).
+<CMD> editPin -fixOverlap 1 -unit MICRON -spreadDirection clockwise -side Right -layer 3 -spreadType center -spacing 2.0 -pin { iomem_valid  iomem_wstrb[*] iomem_addr[*] iomem_wdata[*] iomem_rdata[*]  ser_tx flash_csb flash_clk  flash_io0_oe flash_io1_oe flash_io2_oe flash_io3_oe  flash_io0_do flash_io1_do flash_io2_do flash_io3_do }
+Selected [112] pin for spreading. Could not spread (18 out of 112) pins, either because space provided for spreading pins are less than required or because of constraints on the selected pins or because of some blockage (pin blockage, routing blockage, power stripes etc.) on the selected region.
+
+Following pins are not spread:
+  iomem_valid
+  iomem_wstrb[3]
+  iomem_wstrb[2]
+  iomem_wstrb[1]
+  iomem_wstrb[0]
+  iomem_addr[31]
+  iomem_addr[30]
+  iomem_addr[29]
+  iomem_addr[28]
+  flash_clk
+  flash_io0_oe
+  flash_io1_oe
+  flash_io2_oe
+  flash_io3_oe
+  flash_io0_do
+  flash_io1_do
+  flash_io2_do
+  flash_io3_do
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2737.6M).
+<CMD> editPin -snap TRACK -pin *
+Updated attributes of 123 pin(s) of partition picosoc
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2737.6M).
+<CMD> setPinAssignMode -pinEditInBatch false
+<CMD> legalizePin
+#% Begin legalizePin (date=09/26 21:34:20, mem=2258.4M)
+
+Start pin legalization for the partition [picosoc]:
+Moving Pin [clk] to LEGAL location (   0.000   85.144 4 )
+Moving Pin [resetn] to LEGAL location (   0.000   87.220 2 )
+Moving Pin [iomem_ready] to LEGAL location (   0.000   89.176 4 )
+Moving Pin [iomem_addr[27]] to LEGAL location ( 190.640  189.208 2 )
+Moving Pin [iomem_addr[26]] to LEGAL location ( 190.640  187.192 2 )
+Moving Pin [iomem_addr[25]] to LEGAL location ( 190.640  185.176 2 )
+Moving Pin [iomem_addr[24]] to LEGAL location ( 190.640  183.160 2 )
+Moving Pin [iomem_addr[23]] to LEGAL location ( 190.640  181.180 2 )
+Moving Pin [iomem_addr[22]] to LEGAL location ( 190.640  179.200 2 )
+Moving Pin [iomem_addr[21]] to LEGAL location ( 190.640  177.184 2 )
+Moving Pin [iomem_addr[20]] to LEGAL location ( 190.640  175.168 2 )
+Moving Pin [iomem_addr[19]] to LEGAL location ( 190.640  173.152 2 )
+Moving Pin [iomem_addr[18]] to LEGAL location ( 190.640  171.136 2 )
+Moving Pin [iomem_addr[17]] to LEGAL location ( 190.640  169.120 2 )
+Moving Pin [iomem_addr[16]] to LEGAL location ( 190.640  167.128 4 )
+Moving Pin [iomem_addr[15]] to LEGAL location ( 190.640  165.016 4 )
+Moving Pin [iomem_addr[14]] to LEGAL location ( 190.640  163.000 2 )
+Moving Pin [iomem_addr[13]] to LEGAL location ( 190.640  160.984 2 )
+Moving Pin [iomem_addr[12]] to LEGAL location ( 190.640  158.968 2 )
+Moving Pin [iomem_addr[11]] to LEGAL location ( 190.640  156.952 2 )
+Moving Pin [iomem_addr[10]] to LEGAL location ( 190.640  154.936 2 )
+Moving Pin [iomem_addr[9]] to LEGAL location ( 190.640  152.920 2 )
+Moving Pin [iomem_addr[8]] to LEGAL location ( 190.640  150.940 2 )
+Moving Pin [iomem_addr[7]] to LEGAL location ( 190.640  148.960 2 )
+Moving Pin [iomem_addr[6]] to LEGAL location ( 190.640  146.944 2 )
+Moving Pin [iomem_addr[5]] to LEGAL location ( 190.640  144.928 2 )
+Moving Pin [iomem_addr[4]] to LEGAL location ( 190.640  142.912 2 )
+Moving Pin [iomem_addr[3]] to LEGAL location ( 190.640  140.896 2 )
+Moving Pin [iomem_addr[2]] to LEGAL location ( 190.640  138.880 2 )
+Moving Pin [iomem_addr[1]] to LEGAL location ( 190.640  136.792 4 )
+Moving Pin [iomem_addr[0]] to LEGAL location ( 190.640  134.872 4 )
+Moving Pin [iomem_wdata[31]] to LEGAL location ( 190.640  132.760 2 )
+Moving Pin [iomem_wdata[30]] to LEGAL location ( 190.640  130.744 2 )
+Moving Pin [iomem_wdata[29]] to LEGAL location ( 190.640  128.728 2 )
+Moving Pin [iomem_wdata[28]] to LEGAL location ( 190.640  126.712 2 )
+Moving Pin [iomem_wdata[27]] to LEGAL location ( 190.640  124.696 2 )
+Moving Pin [iomem_wdata[26]] to LEGAL location ( 190.640  122.680 2 )
+Moving Pin [iomem_wdata[25]] to LEGAL location ( 190.640  120.700 2 )
+Moving Pin [iomem_wdata[24]] to LEGAL location ( 190.640  118.720 2 )
+Moving Pin [iomem_wdata[23]] to LEGAL location ( 190.640  116.704 2 )
+Moving Pin [iomem_wdata[22]] to LEGAL location ( 190.640  114.688 2 )
+Moving Pin [iomem_wdata[21]] to LEGAL location ( 190.640  112.672 2 )
+Moving Pin [iomem_wdata[20]] to LEGAL location ( 190.640  110.656 2 )
+Moving Pin [iomem_wdata[19]] to LEGAL location ( 190.640  108.640 2 )
+Moving Pin [iomem_wdata[18]] to LEGAL location ( 190.640  106.648 4 )
+Moving Pin [iomem_wdata[17]] to LEGAL location ( 190.640  104.536 4 )
+Moving Pin [iomem_wdata[16]] to LEGAL location ( 190.640  102.520 2 )
+Moving Pin [iomem_wdata[15]] to LEGAL location ( 190.640  100.504 2 )
+Moving Pin [iomem_wdata[14]] to LEGAL location ( 190.640   98.488 2 )
+Moving Pin [iomem_wdata[13]] to LEGAL location ( 190.640   96.472 2 )
+Moving Pin [iomem_wdata[12]] to LEGAL location ( 190.640   94.456 2 )
+Moving Pin [iomem_wdata[11]] to LEGAL location ( 190.640   92.440 2 )
+Moving Pin [iomem_wdata[10]] to LEGAL location ( 190.640   90.460 2 )
+Moving Pin [iomem_wdata[9]] to LEGAL location ( 190.640   88.480 2 )
+Moving Pin [iomem_wdata[8]] to LEGAL location ( 190.640   86.464 2 )
+Moving Pin [iomem_wdata[7]] to LEGAL location ( 190.640   84.448 2 )
+Moving Pin [iomem_wdata[6]] to LEGAL location ( 190.640   82.432 2 )
+Moving Pin [iomem_wdata[5]] to LEGAL location ( 190.640   80.416 2 )
+Moving Pin [iomem_wdata[4]] to LEGAL location ( 190.640   78.400 2 )
+Moving Pin [iomem_wdata[3]] to LEGAL location ( 190.640   76.312 4 )
+Moving Pin [iomem_wdata[2]] to LEGAL location ( 190.640   74.392 4 )
+Moving Pin [iomem_wdata[1]] to LEGAL location ( 190.640   72.280 2 )
+Moving Pin [iomem_wdata[0]] to LEGAL location ( 190.640   70.264 2 )
+Moving Pin [iomem_rdata[31]] to LEGAL location ( 190.640   68.248 2 )
+Moving Pin [iomem_rdata[30]] to LEGAL location ( 190.640   66.232 2 )
+Moving Pin [iomem_rdata[29]] to LEGAL location ( 190.640   64.216 2 )
+Moving Pin [iomem_rdata[28]] to LEGAL location ( 190.640   62.200 2 )
+Moving Pin [iomem_rdata[27]] to LEGAL location ( 190.640   60.220 2 )
+Moving Pin [iomem_rdata[26]] to LEGAL location ( 190.640   58.240 2 )
+Moving Pin [iomem_rdata[25]] to LEGAL location ( 190.640   56.224 2 )
+Moving Pin [iomem_rdata[24]] to LEGAL location ( 190.640   54.208 2 )
+Moving Pin [iomem_rdata[23]] to LEGAL location ( 190.640   52.192 2 )
+Moving Pin [iomem_rdata[22]] to LEGAL location ( 190.640   50.176 2 )
+Moving Pin [iomem_rdata[21]] to LEGAL location ( 190.640   48.160 2 )
+Moving Pin [iomem_rdata[20]] to LEGAL location ( 190.640   46.168 4 )
+Moving Pin [iomem_rdata[19]] to LEGAL location ( 190.640   44.056 4 )
+Moving Pin [iomem_rdata[18]] to LEGAL location ( 190.640   42.040 2 )
+Moving Pin [iomem_rdata[17]] to LEGAL location ( 190.640   40.024 2 )
+Moving Pin [iomem_rdata[16]] to LEGAL location ( 190.640   38.008 2 )
+Moving Pin [iomem_rdata[15]] to LEGAL location ( 190.640   35.992 2 )
+Moving Pin [iomem_rdata[14]] to LEGAL location ( 190.640   33.976 2 )
+Moving Pin [iomem_rdata[13]] to LEGAL location ( 190.640   31.960 2 )
+Moving Pin [iomem_rdata[12]] to LEGAL location ( 190.640   29.980 2 )
+Moving Pin [iomem_rdata[11]] to LEGAL location ( 190.640   28.000 2 )
+Moving Pin [iomem_rdata[10]] to LEGAL location ( 190.640   25.984 2 )
+Moving Pin [iomem_rdata[9]] to LEGAL location ( 190.640   23.968 2 )
+Moving Pin [iomem_rdata[8]] to LEGAL location ( 190.640   21.952 2 )
+Moving Pin [iomem_rdata[7]] to LEGAL location ( 190.640   19.936 2 )
+Moving Pin [iomem_rdata[6]] to LEGAL location ( 190.640   17.920 2 )
+Moving Pin [iomem_rdata[5]] to LEGAL location ( 190.640   15.832 4 )
+Moving Pin [iomem_rdata[4]] to LEGAL location ( 190.640   13.912 4 )
+Moving Pin [iomem_rdata[3]] to LEGAL location ( 190.640   11.800 2 )
+Moving Pin [iomem_rdata[2]] to LEGAL location ( 190.640    9.784 2 )
+Moving Pin [iomem_rdata[1]] to LEGAL location ( 190.640    7.768 2 )
+Moving Pin [iomem_rdata[0]] to LEGAL location ( 190.640    5.752 2 )
+Moving Pin [irq_5] to LEGAL location (   0.000   93.208 4 )
+Moving Pin [irq_6] to LEGAL location (   0.000   95.248 2 )
+Moving Pin [irq_7] to LEGAL location (   0.000   97.240 4 )
+Moving Pin [ser_tx] to LEGAL location ( 190.640    3.736 2 )
+Moving Pin [ser_rx] to LEGAL location (   0.000   91.216 2 )
+Moving Pin [flash_csb] to LEGAL location ( 190.640    1.720 2 )
+Moving Pin [flash_io0_di] to LEGAL location (   0.000   99.280 2 )
+Moving Pin [flash_io1_di] to LEGAL location (   0.000  101.260 2 )
+Moving Pin [flash_io2_di] to LEGAL location (   0.000  103.240 2 )
+Moving Pin [flash_io3_di] to LEGAL location (   0.000  105.304 4 )
+Summary report for top level: [picosoc] 
+	Total Pads                         : 0
+	Total Pins                         : 123
+	Legally Assigned Pins              : 105
+	Illegally Assigned Pins            : 0
+	Unplaced Pins                      : 18
+	Constant/Spl Net Pins              : 0
+	Internal Pins                      : 0
+	Legally Assigned Feedthrough Pins  : 0
+	Illegally Assigned Feedthrough Pins: 0
+End of Summary report
+105 pin(s) of the Partition picosoc were legalized.
+End pin legalization for the partition [picosoc].
+
+#% End legalizePin (date=09/26 21:34:20, total cpu=0:00:00.1, real=0:00:00.0, peak res=2258.8M, current mem=2258.8M)
+<CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Pad -stacked_via_bottom_layer M1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+The ring targets are set to core/block ring wires.
+addRing command will consider rows while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will ignore shorts while creating rings.
+<CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top M7 bottom M7 left M6 right M6} -width 2.176 -spacing 0.384 -offset 0.384 -center 0 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+#% Begin addRing (date=09/26 21:34:20, mem=2258.8M)
+
+viaInitial starts at Fri Sep 26 21:34:20 2025
+viaInitial ends at Fri Sep 26 21:34:20 2025
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Ring generation is complete.
+vias are now being generated.
+addRing created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M6   |        4       |       NA       |
+|   V6   |        8       |        0       |
+|   M7   |        4       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addRing (date=09/26 21:34:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=2262.4M, current mem=2262.4M)
+<CMD> addStripe -skip_via_on_wire_shape blockring -direction horizontal -set_to_set_distance 2.16 -skip_via_on_pin Standardcell -stacked_via_top_layer M1 -layer M2 -width 0.072 -nets VDD -stacked_via_bottom_layer M1 -start_from bottom -snap_wire_center_to_grid None -start_offset -0.044 -stop_offset -0.044
+#% Begin addStripe (date=09/26 21:34:20, mem=2262.4M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M2 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2737.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+The core ring for VDD is incomplete. The core ring will not be used as a boundary for stripes. In this situation, the power planner will generate stripes only within the core area.
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Stripe generation is complete.
+addStripe created 83 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M2   |       83       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:34:21, total cpu=0:00:00.1, real=0:00:00.0, peak res=2263.5M, current mem=2263.5M)
+<CMD> addStripe -skip_via_on_wire_shape blockring -direction horizontal -set_to_set_distance 2.16 -skip_via_on_pin Standardcell -stacked_via_top_layer M1 -layer M2 -width 0.072 -nets VSS -stacked_via_bottom_layer M1 -start_from bottom -snap_wire_center_to_grid None -start_offset 1.036 -stop_offset -0.044
+#% Begin addStripe (date=09/26 21:34:21, mem=2263.5M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M2 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2737.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+The core ring for VSS is incomplete. The core ring will not be used as a boundary for stripes. In this situation, the power planner will generate stripes only within the core area.
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Stripe generation is complete.
+addStripe created 83 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M2   |       83       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:34:21, total cpu=0:00:00.1, real=0:00:00.0, peak res=2263.5M, current mem=2263.5M)
+<CMD> addStripe -skip_via_on_wire_shape Noshape -set_to_set_distance 12.960 -skip_via_on_pin Standardcell -stacked_via_top_layer Pad -spacing 0.360 -xleft_offset 0.360 -layer M3 -width 0.936 -nets {VDD VSS} -stacked_via_bottom_layer M2 -start_from left
+#% Begin addStripe (date=09/26 21:34:21, mem=2263.5M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-xleft_offset" is obsolete and has been replaced by "-start_offset". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "-start_offset"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M3 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2737.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+*** Stripes and vias are being generated (current mem: 2737.559)***
+Start to generate stripes.
+Stripe generate is completed (cpu time: 0:00:00.0, peak mem: 2737.559M)
+Start to generate vias.
+    Completing 10% (cpu time: 0:00:00.1, peak mem: 2737.559M)
+    Completing 20% (cpu time: 0:00:00.1, peak mem: 2737.559M)
+    Completing 30% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 40% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 50% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 60% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 70% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 80% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 90% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 100% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+  stripes and vias are completed(total cpu time: 0:00:00.1, peak mem: 2737.559M)
+Stripe generation is complete.
+addStripe created 28 wires.
+ViaGen created 2548 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V2   |      2324      |        0       |
+|   M3   |       28       |       NA       |
+|   V3   |       56       |        0       |
+|   V4   |       56       |        0       |
+|   V5   |       56       |        0       |
+|   V6   |       56       |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:34:21, total cpu=0:00:00.3, real=0:00:00.0, peak res=2263.9M, current mem=2263.9M)
+<CMD> addStripe -skip_via_on_wire_shape Noshape -direction horizontal -set_to_set_distance 21.6 -skip_via_on_pin Standardcell -stacked_via_top_layer M7 -spacing 0.864 -layer M4 -width 0.864 -nets {VDD VSS} -stacked_via_bottom_layer M3 -start_from bottom
+#% Begin addStripe (date=09/26 21:34:21, mem=2263.9M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M4 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2737.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2737.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+*** Stripes and vias are being generated (current mem: 2737.559)***
+Start to generate stripes.
+Stripe generate is completed (cpu time: 0:00:00.0, peak mem: 2737.559M)
+Start to generate vias.
+    Completing 10% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 20% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 30% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 40% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 50% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 60% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 70% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 80% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 90% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+    Completing 100% (cpu time: 0:00:00.0, peak mem: 2737.559M)
+  stripes and vias are completed(total cpu time: 0:00:00.0, peak mem: 2737.559M)
+Stripe generation is complete.
+addStripe created 18 wires.
+ViaGen created 324 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V3   |       252      |        0       |
+|   M4   |       18       |       NA       |
+|   V4   |       36       |        0       |
+|   V5   |       36       |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:34:21, total cpu=0:00:00.1, real=0:00:00.0, peak res=2263.9M, current mem=2263.9M)
+<CMD> setSrouteMode -reset
+<CMD> setSrouteMode -viaConnectToShape { noshape }
+<CMD> sroute -connect { corePin } -layerChangeRange { M1(1) M7(1) } -blockPinTarget { nearestTarget } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -deleteExistingRoutes -allowJogging 0 -crossoverViaLayerRange { M1(1) Pad(10) } -nets { VDD VSS } -allowLayerChange 0 -targetViaLayerRange { M1(1) Pad(10) }
+#% Begin sroute (date=09/26 21:34:21, mem=2264.0M)
+**WARN: (IMPSR-4058):	Sroute option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+**WARN: (IMPSR-4058):	Sroute option: floatingStripeTarget should be used in conjunction with option: -connect floatingStripe. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+*** Begin SPECIAL ROUTE on Fri Sep 26 21:34:21 2025 ***
+SPECIAL ROUTE ran on directory: /home/kevinlevin/Projects/RISC-V/reports_simulations
+SPECIAL ROUTE ran on machine: raindrop (Linux 5.14.0-570.44.1.el9_6.x86_64 x86_64 3.33Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 10
+srouteFloatingStripeTarget set to "blockring padring ring stripe ringpin blockpin followpin"
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteNoLayerChangeRoute set to true
+srouteNoViaOnWireShape set to "padring ring stripe blockring blockpin coverpin blockwire corewire followpin iowire"
+sroutePadPinAllPorts set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteStraightConnections set to "straightWithDrcClean"
+srouteTopLayerLimit set to 7
+srouteTopTargetLayerLimit set to 10
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 318.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+**WARN: (IMPSR-4302):	Cap-table/qrcTechFile is found in the design, so the same information from the technology file will be ignored.
+Read in 21 layers, 10 routing layers, 1 overlap layer
+Read in 1 nondefault rule, 0 used
+Read in 424 macros, 94 used
+Read in 2569 components
+  2569 core components: 94 unplaced, 0 placed, 2475 fixed
+Read in 105 physical pins
+  105 physical pins: 0 unplaced, 105 placed, 0 fixed
+Read in 18 logical pins
+Read in 123 nets
+Read in 2 special nets, 2 routed
+Read in 5243 terminals
+2 nets selected.
+
+Begin power routing ...
+**WARN: (IMPSR-554):	The specified top target layer is beyond top routing layer. Set top target layer to 7.
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of Core ports routed: 0  open: 332
+  Number of Followpin connections: 166
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 318.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 105 io pins ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+sroute created 166 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M1   |       166      |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End sroute (date=09/26 21:34:21, total cpu=0:00:00.2, real=0:00:00.0, peak res=2274.1M, current mem=2274.1M)
+<CMD> editPowerVia -add_vias 1 -orthogonal_only 0
+#% Begin editPowerVia (date=09/26 21:34:21, mem=2274.1M)
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+ViaGen engine uses clone via flow to insert special vias. Open fgc and cce engine automatically.
+
+Multi-CPU acceleration using 8 CPU(s).
+Multi Thread begin for M1 horizontal
+Clone Via Engine is enabled.
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 49.42).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 49.42).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 92.62).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 92.62).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 135.82).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 135.82).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 179.02).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 179.02).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 100% finished
+Multi Thread begin for M2 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 49.42).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 49.42).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 92.62).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 92.62).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 135.82).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 135.82).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 179.02).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 179.02).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 100% finished
+Multi Thread begin for M3 vertical
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+Viagen work status, 100% finished
+Multi Thread begin for M4 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 100% finished
+Multi Thread begin for M6 vertical
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 100% finished
+Multi Thread begin for M7 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 100% finished
+ViaGen created 166 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V1   |       166      |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End editPowerVia (date=09/26 21:34:22, total cpu=0:00:00.3, real=0:00:01.0, peak res=2274.1M, current mem=2272.7M)
+<CMD> verify_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 2725.6) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+ VERIFY_DRC: checking all layers except Pad to Pad ...
+  VERIFY DRC ...... Using new threading
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Thread : 5 finished.
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Thread : 0 finished.
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY DRC ...... Thread : 6 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+ VERIFY_DRC: checking layers from Pad to Pad ...
+**WARN: (IMPVFG-1198):	The number of CPUs requested 8 is larger than that verify_drc used 1. In Multithreading mode, the number of CPUs verify_drc used is not larger than the number of subareas.
+ Use 'setMultiCpuUsage -localCpu' to specify the less cup number if the verify area is not large.
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU TIME: 0:00:00.6  ELAPSED TIME: 0:00:00.0  MEM: 268.1M) ***
+
+<CMD> setOptMode -holdTargetSlack 0.020
+<CMD> setOptMode -setupTargetSlack 0.020
+<CMD> colorizePowerMesh
+#% Begin colorizePowerMesh (date=09/26 21:34:22, mem=2279.1M)
+colorize geometry ... Extracting standard cell pins and blockage ...... 
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Pin and blockage extraction finished
+done
+clear drc markers and check special mask spacing by verify_drc ... 
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Thread : 5 finished.
+ VERIFY DRC ...... Thread : 6 finished.
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Thread : 0 finished.
+
+  Verification Complete : 76 Viols.
+
+ Violation Summary By Layer and Type:
+
+	         ColChg   Totals
+	M6           40       40
+	M7           36       36
+	Totals       76       76
+
+ *** End Verify DRC (CPU TIME: 0:00:00.0  ELAPSED TIME: 0:00:00.0  MEM: 0.0M) ***
+
+Un-suppress "**WARN ..." messages.
+#% End colorizePowerMesh (date=09/26 21:34:22, total cpu=0:00:00.2, real=0:00:00.0, peak res=2279.1M, current mem=2278.2M)
+<CMD> place_opt_design
+#% Begin place_opt_design (date=09/26 21:34:22, mem=2278.2M)
+**INFO: User settings:
+setDesignMode -bottomRoutingLayer    2
+setDesignMode -node                  N7
+setDesignMode -process               7
+setDesignMode -topRoutingLayer       7
+setExtractRCMode -coupling_c_th      0.1
+setExtractRCMode -relative_c_th      1
+setExtractRCMode -total_c_th         0
+setDelayCalMode -engine              aae
+setOptMode -opt_hold_target_slack    0.02
+setOptMode -opt_setup_target_slack   0.02
+setPlaceMode -place_detail_dpt_flow  true
+
+*** place_opt_design #1 [begin] () : totSession cpu/real = 0:00:52.8/0:00:31.9 (1.7), mem = 2993.7M
+No user sequential activity specified, applying default sequential activity of "0.2" for Dynamic Power reporting.
+'set_default_switching_activity' finished successfully.
+*** Starting GigaPlace ***
+-earlyGlobalBlockTracks {}                # string, default="", private
+-earlyGlobalCapacityScreen {}             # string, default="", private
+There is no track adjustment
+Starting place_opt_design V2 flow
+*** GlobalPlace #1 [begin] (place_opt_design #1) : totSession cpu/real = 0:00:53.1/0:00:32.2 (1.7), mem = 3073.4M
+Current (total cpu=0:00:53.3, real=0:00:39.0, peak res=2596.9M, current mem=2595.8M)
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_output_delay                                  | 0              | 2              
+set_input_delay                                   | 0              | 2              
+set_false_path                                    | 1              | 1              
+create_clock                                      | 1              | 0              
+get_ports                                         | 7              | 0              
+current_design                                    | 0              | 1              
+------------------------------------------------------------------------------------
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2609.3M, current mem=2609.3M)
+Current (total cpu=0:00:53.4, real=0:00:39.0, peak res=2609.3M, current mem=2609.3M)
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 6 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:03.6) ***
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Deleted 2475 physical insts (cell - / prefix -).
+Did not delete 2475 physical insts as they were marked preplaced.
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+No user-set net weight.
+Net fanout histogram:
+2		: 19729 (57.1%) nets
+3		: 10184 (29.5%) nets
+4     -	14	: 3966 (11.5%) nets
+15    -	39	: 621 (1.8%) nets
+40    -	79	: 36 (0.1%) nets
+80    -	159	: 3 (0.0%) nets
+160   -	319	: 35 (0.1%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 1 (0.0%) nets
+Scan chains were not defined.
+#std cell=36997 (2475 fixed + 34522 movable) #buf cell=0 #inv cell=10312 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=34575 #term=133055 #term/net=3.85, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=121
+stdCell: 36997 single + 0 double + 0 multi
+Total standard cell length = 81.7517 (mm), area = 0.0883 (mm^2)
+Average module density = 2.848.
+Density for the design = 2.848.
+       = stdcell_area 373530 sites (87137 um^2) / alloc_area 131175 sites (30601 um^2).
+Pin Density = 0.9774.
+            = total # of pins 133055 / total area 136125.
+**ERROR: (IMPSP-190):	Design has util 284.8% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+**placeDesign ... cpu = 0: 0: 4, real = 0: 0: 1, mem = 3032.5M **
+*** GlobalPlace #1 [finish] (place_opt_design #1) : cpu/real = 0:00:04.4/0:00:01.9 (2.3), totSession cpu/real = 0:00:57.5/0:00:34.1 (1.7), mem = 3032.5M
+Enable CTE adjustment.
+Enable Layer aware incrSKP.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2661.8M, totSessionCpu=0:00:58 **
+**ERROR: Design must be placed before running "optDesign"
+**ERROR: Design must be placed before running "optDesign"
+**place_opt_design ... cpu = 0:00:05, real = 0:00:02, mem = 3032.5M **
+*** Finished GigaPlace ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSP-190            1  Design has util %.1f%% > 100%%, placer c...
+*** Message Summary: 0 warning(s), 1 error(s)
+
+*** place_opt_design #1 [finish] () : cpu/real = 0:00:04.7/0:00:02.3 (2.1), totSession cpu/real = 0:00:57.6/0:00:34.2 (1.7), mem = 3032.5M
+#% End place_opt_design (date=09/26 21:34:24, total cpu=0:00:04.7, real=0:00:02.0, peak res=2750.4M, current mem=2662.1M)
+**ERROR: (IMPSYT-6692):	Invalid return code while executing '../scripts/innovus.tcl' was returned and script processing was stopped. Review the following error in '../scripts/innovus.tcl' then restart.
+**ERROR: (IMPSYT-6693):	Error message: ../scripts/innovus.tcl: 1.
+<CMD> win
+<CMD> zoomBox -876.90350 -560.33600 2040.41350 863.48700
+<CMD> zoomBox -287.52625 -130.33500 812.73925 406.65950
+<CMD> zoomBox -233.99425 -91.27875 701.23175 365.16675
+<CMD> zoomBox -67.05025 20.99625 347.91500 223.52375
+<CMD> zoomBox -148.29800 -38.45175 426.04850 241.86325
+<CMD> zoomBox -79.92275 -6.82475 335.04300 195.70300
+<CMD> place_opt_design
+#% Begin place_opt_design (date=09/26 21:37:08, mem=2853.2M)
+**INFO: User settings:
+setDesignMode -bottomRoutingLayer                                2
+setDesignMode -node                                              N7
+setDesignMode -process                                           7
+setDesignMode -topRoutingLayer                                   7
+setExtractRCMode -coupling_c_th                                  0.1
+setExtractRCMode -engine                                         preRoute
+setExtractRCMode -relative_c_th                                  1
+setExtractRCMode -total_c_th                                     0
+setDelayCalMode -engine                                          aae
+setDelayCalMode -ignoreNetLoad                                   false
+setScanReorderMode -msvRegrouping                                true
+setOptMode -opt_reclaim_area_weak_cell_recovery                  false
+setOptMode -opt_buffer_global_opt_compact_flow                   true
+setOptMode -opt_buffer_opt_timing_compact_flow                   true
+setOptMode -opt_exp_fix_sensitivity                              true
+setOptMode -opt_multi_bit_flop_merge_flow                        GlobalOpt
+setOptMode -opt_exp_flow_n5_speedup                              true
+setOptMode -opt_exp_route_type_relax_congestion_check_level      high
+setOptMode -opt_exp_setup_polishing_final_timing_jump            true
+setOptMode -opt_hold_target_slack                                0.02
+setOptMode -opt_timing_restructuring_effort                      medium
+setOptMode -opt_refine_place                                     false
+setPlaceMode -autoEnableFGCUnder10nm                             false
+setPlaceMode -autoEnableFGCUnder16nm                             false
+setPlaceMode -clusterFix                                         true
+setPlaceMode -exp_gigaplace_padding_adjustments_for_adv_nodes    true
+setPlaceMode -exp_slack_driven                                   true
+setPlaceMode -expAdvPinAccess                                    false
+setPlaceMode -expAutoPinAccessLayer                              false
+setPlaceMode -expHiddenFastMode                                  1
+setPlaceMode -expPaddingMinPadRatio                              1.125
+setPlaceMode -expPaddingPrepareDataMT                            true
+setPlaceMode -expTrimOptBeforeTDGP                               false
+setPlaceMode -ignoreLowEffortPathGroups                          false
+setPlaceMode -IOSlackAdjust                                      false
+setPlaceMode -ipReuseSKPTG                                       true
+setPlaceMode -ipScanReorderInOpt                                 true
+setPlaceMode -ipSolverStopCritJ89                                true
+setPlaceMode -ipTimingEffortLow                                  false
+setPlaceMode -NMPfixAreaCalcBug                                  1
+setPlaceMode -place_detail_activity_power_driven                 false
+setPlaceMode -place_detail_color_aware_legal                     false
+setPlaceMode -place_detail_dpt_flow                              true
+setPlaceMode -place_detail_drc_check_short_only                  true
+setPlaceMode -place_detail_exp_synthesis_mode                    true
+setPlaceMode -place_global_exp_adjust_low_bound                  -8
+setPlaceMode -place_global_exp_init_grid_speedup                 true
+setPlaceMode -place_global_exp_init_inst_and_net_speedup         true
+setPlaceMode -place_global_exp_skp_adjust_scale_mode             2
+setPlaceMode -place_global_exp_skp_adjust_scale_start_iteration  0
+setPlaceMode -place_global_exp_skp_adjust_scale_threshold_down   -80
+setPlaceMode -place_global_exp_skp_adjust_scale_threshold_up     0
+setPlaceMode -place_global_exp_skp_mt_enhancement                true
+setPlaceMode -place_global_exp_skp_support_aocv                  false
+setPlaceMode -place_global_exp_support_layer_assign              true
+setPlaceMode -resetCombineRFLevel                                1000
+setPlaceMode -RTCSpread                                          false
+setPlaceMode -tdgp0DelayModeFix                                  true
+setPlaceMode -tdgp_all_view_vsm                                  false
+setPlaceMode -tdgp_basic_pg                                      true
+setPlaceMode -tdgp_repeat_start_level                            0
+setPlaceMode -tdgpAdjustUCFactor                                 false
+setPlaceMode -tdgpForceSimplified                                true
+setPlaceMode -tdgpInitIgnoreNetLoad                              false
+setPlaceMode -tdgpMinUCFactor                                    0.5
+setPlaceMode -tdgpPack                                           true
+setPlaceMode -tdgpPackEndPoints                                  true
+setPlaceMode -tdgpParallelArcMergeFix                            true
+setPlaceMode -tdgpRealMaxUCFactor                                0.5
+setPlaceMode -tdgpRealSlackByFastProp                            true
+setPlaceMode -tdgpRestartFromSensPrecond                         false
+setPlaceMode -tdgpScaleUp                                        31
+setPlaceMode -tdgpSetEndPtSlew                                   false
+setPlaceMode -tdgpShiftMode                                      2
+setPlaceMode -tdgpSinglePinFixedNetWeight                        1.5
+setPlaceMode -tdgpSlackKeepTop                                   0
+setPlaceMode -tdgpSlackMarginCTEAdjust                           true
+setPlaceMode -tdgpSlackMarginKeepPositiveSoftPhaseSlack          true
+setPlaceMode -tdgpSlackMarginMode                                1
+setPlaceMode -tdgpSlackMarginPercentage                          1
+setPlaceMode -tdgpSlackMarginPreserve                            false
+setPlaceMode -tdgpSlackMarginScaleAdjustPower                    0.5
+setPlaceMode -tdgpThruLatch                                      false
+setPlaceMode -tdgpUseCTESlew                                     true
+setPlaceMode -tdgpViewPruning                                    true
+setPlaceMode -timingDriven                                       true
+setPlaceMode -trimView                                           allViews
+setPlaceMode -usePreconditioning                                 true
+setPlaceMode -VHFThreshold                                       2147483647
+setAnalysisMode -analysisType                                    single
+setAnalysisMode -checkType                                       setup
+setAnalysisMode -clkSrcPath                                      false
+setAnalysisMode -clockPropagation                                forcedIdeal
+
+*** place_opt_design #2 [begin] () : totSession cpu/real = 0:01:04.5/0:03:17.6 (0.3), mem = 3064.5M
+*** Starting GigaPlace ***
+-earlyGlobalBlockTracks {}                # string, default="", private
+-earlyGlobalCapacityScreen {}             # string, default="", private
+There is no track adjustment
+Starting place_opt_design V2 flow
+*** GlobalPlace #1 [begin] (place_opt_design #2) : totSession cpu/real = 0:01:04.6/0:03:17.7 (0.3), mem = 3096.5M
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 0 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:03.5) ***
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Deleted 0 physical inst  (cell - / prefix -).
+Did not delete 2475 physical insts as they were marked preplaced.
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+No user-set net weight.
+Net fanout histogram:
+2		: 19729 (57.1%) nets
+3		: 10184 (29.5%) nets
+4     -	14	: 3966 (11.5%) nets
+15    -	39	: 621 (1.8%) nets
+40    -	79	: 36 (0.1%) nets
+80    -	159	: 3 (0.0%) nets
+160   -	319	: 35 (0.1%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 1 (0.0%) nets
+Scan chains were not defined.
+#std cell=36997 (2475 fixed + 34522 movable) #buf cell=0 #inv cell=10312 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=34575 #term=133055 #term/net=3.85, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=121
+stdCell: 36997 single + 0 double + 0 multi
+Total standard cell length = 81.7517 (mm), area = 0.0883 (mm^2)
+Average module density = 2.848.
+Density for the design = 2.848.
+       = stdcell_area 373530 sites (87137 um^2) / alloc_area 131175 sites (30601 um^2).
+Pin Density = 0.9774.
+            = total # of pins 133055 / total area 136125.
+**ERROR: (IMPSP-190):	Design has util 284.8% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+**placeDesign ... cpu = 0: 0: 4, real = 0: 0: 2, mem = 3096.5M **
+*** GlobalPlace #1 [finish] (place_opt_design #2) : cpu/real = 0:00:04.0/0:00:01.8 (2.3), totSession cpu/real = 0:01:08.7/0:03:19.5 (0.3), mem = 3096.5M
+Enable CTE adjustment.
+Enable Layer aware incrSKP.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2863.8M, totSessionCpu=0:01:09 **
+**ERROR: Design must be placed before running "optDesign"
+**ERROR: Design must be placed before running "optDesign"
+**place_opt_design ... cpu = 0:00:04, real = 0:00:02, mem = 3096.5M **
+*** Finished GigaPlace ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSP-190            1  Design has util %.1f%% > 100%%, placer c...
+*** Message Summary: 0 warning(s), 1 error(s)
+
+*** place_opt_design #2 [finish] () : cpu/real = 0:00:04.2/0:00:01.9 (2.2), totSession cpu/real = 0:01:08.7/0:03:19.5 (0.3), mem = 3096.5M
+#% End place_opt_design (date=09/26 21:37:10, total cpu=0:00:04.2, real=0:00:02.0, peak res=2969.1M, current mem=2863.8M)
+1
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_misc -isVisible 1
+<CMD> setLayerPreference node_misc -isVisible 0
+<CMD> setLayerPreference node_gird -isVisible 1
+<CMD> setLayerPreference node_gird -isVisible 0
+<CMD> setLayerPreference node_overlay -isVisible 1
+<CMD> setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+<CMD> setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+<CMD> fit
+<CMD> setLayerPreference node_overlay -isVisible 0
+<CMD> setLayerPreference node_track -isVisible 1
+<CMD> setLayerPreference node_track -isVisible 0
+<CMD> setLayerPreference node_cell -isVisible 1
+<CMD> setLayerPreference node_cell -isVisible 0
+<CMD> setLayerPreference node_blockage -isVisible 1
+<CMD> setLayerPreference node_blockage -isVisible 0
+<CMD> setLayerPreference node_row -isVisible 1
+<CMD> setLayerPreference node_row -isVisible 0
+<CMD> setLayerPreference node_row -isVisible 1
+<CMD> setLayerPreference node_row -isVisible 0
+<CMD> setLayerPreference node_cell -isVisible 1
+<CMD> setLayerPreference node_blockage -isVisible 1
+<CMD> setLayerPreference node_floorplan -isVisible 1
+<CMD> setLayerPreference node_floorplan -isVisible 0
+<CMD> setLayerPreference node_power -isVisible 1
+<CMD> setLayerPreference node_power -isVisible 0
+<CMD> ccopt_design
+#% Begin ccopt_design (date=09/26 21:38:24, mem=2901.5M)
+**ERROR: (IMPCCOPT-2440):	The input db is PODv2. Please try clock_opt_design.
+#% End ccopt_design (date=09/26 21:38:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=2901.5M, current mem=2900.5M)
+
+<CMD> ccopt_design
+#% Begin ccopt_design (date=09/26 21:38:28, mem=2900.5M)
+**ERROR: (IMPCCOPT-2440):	The input db is PODv2. Please try clock_opt_design.
+#% End ccopt_design (date=09/26 21:38:28, total cpu=0:00:00.0, real=0:00:00.0, peak res=2900.5M, current mem=2900.5M)
+
+<CMD> routeDesign
+#% Begin routeDesign (date=09/26 21:38:46, mem=2900.5M)
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2900.64 (MB), peak = 2969.09 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+**INFO: User settings:
+setNanoRouteMode -route_detail_use_min_spacing_for_blockage   auto
+setNanoRouteMode -route_route_side                            front
+setNanoRouteMode -route_extract_third_party_compatible        false
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer  2
+setNanoRouteMode -route_exp_design_mode_top_routing_layer     7
+setNanoRouteMode -route_strict_honor_route_rule               false
+setDesignMode -bottomRoutingLayer                             2
+setDesignMode -node                                           N7
+setDesignMode -process                                        7
+setDesignMode -topRoutingLayer                                7
+setExtractRCMode -coupling_c_th                               0.1
+setExtractRCMode -engine                                      preRoute
+setExtractRCMode -relative_c_th                               1
+setExtractRCMode -total_c_th                                  0
+setDelayCalMode -engine                                       aae
+setDelayCalMode -ignoreNetLoad                                false
+
+#**INFO: multi-cut via swapping will not be performed after routing.
+#**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+Begin checking placement ... (start mem=3096.5M, init mem=3096.5M)
+*info: Placed = 2475           (Fixed = 2475)
+*info: Unplaced = 34522       
+Placement Density:284.75%(87137/30600)
+Placement Density (including fixed std cells):278.03%(88291/31755)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=3064.5M)
+
+changeUseClockNetStatus Option :  -ignoreSkipRoutingNets -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=3064.5M) ***
+% Begin globalDetailRoute (date=09/26 21:38:46, mem=2898.4M)
+
+globalDetailRoute
+
+#Start globalDetailRoute on Fri Sep 26 21:38:46 2025
+#
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_rd_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_qspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_dspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_ddr_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_resetn_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[3] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (EMS-27) Message (NRIG-68) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (NRIG-153) NET clk has 10659 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET clk before continuing.
+#WARNING (NRIG-153) NET resetn has 247 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET resetn before continuing.
+#WARNING (NRIG-153) NET iomem_valid has 2 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_valid before continuing.
+#WARNING (NRIG-153) NET iomem_ready has 1 unplaced INSTANCE before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_ready before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[3] has 6 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[3] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[2] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[2] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[1] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[1] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[0] has 8 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[0] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[31] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[31] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[30] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[30] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[29] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[29] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[28] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[28] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[27] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[27] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[26] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[26] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[25] has 4 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[25] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[24] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[24] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[23] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[23] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[22] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[22] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[21] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[21] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[20] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[20] before continuing.
+#WARNING (EMS-27) Message (NRIG-153) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRIG-155) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+% End globalDetailRoute (date=09/26 21:38:46, total cpu=0:00:00.1, real=0:00:00.0, peak res=2899.4M, current mem=2899.4M)
+#Default setup view is reset to view_tc.
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2899.40 (MB), peak = 2969.09 (MB)
+#
+#  Scalability Statistics
+#
+#-----------------+---------+-------------+------------+
+#  routeDesign    | cpu time| elapsed time| scalability|
+#-----------------+---------+-------------+------------+
+#  Entire Command | 00:00:00|     00:00:00|         1.1|
+#-----------------+---------+-------------+------------+
+#
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   NRIG-68          133078  %s %s connected to routing %s %s is %s. ...
+WARNING   NRIG-153         34719  %s %s has %d unplaced %s%s before routin...
+ERROR     NRIG-155         34719  Place the instance for %s %s before cont...
+*** Message Summary: 167797 warning(s), 34719 error(s)
+
+#% End routeDesign (date=09/26 21:38:46, total cpu=0:00:00.3, real=0:00:00.0, peak res=2900.5M, current mem=2899.4M)
+0
+<CMD> routeDesign
+#% Begin routeDesign (date=09/26 21:38:55, mem=2899.5M)
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2899.52 (MB), peak = 2969.09 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+**INFO: User settings:
+setNanoRouteMode -route_detail_use_min_spacing_for_blockage                               auto
+setNanoRouteMode -route_route_side                                                        front
+setNanoRouteMode -route_extract_third_party_compatible                                    false
+setNanoRouteMode -route_global_exp_timing_driven_use_tif_timing_engine_for_import_design  true
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer                              2
+setNanoRouteMode -route_exp_design_mode_top_routing_layer                                 7
+setNanoRouteMode -route_strict_honor_route_rule                                           false
+setDesignMode -bottomRoutingLayer                                                         2
+setDesignMode -node                                                                       N7
+setDesignMode -process                                                                    7
+setDesignMode -topRoutingLayer                                                            7
+setExtractRCMode -coupling_c_th                                                           0.1
+setExtractRCMode -engine                                                                  preRoute
+setExtractRCMode -relative_c_th                                                           1
+setExtractRCMode -total_c_th                                                              0
+setDelayCalMode -engine                                                                   aae
+setDelayCalMode -ignoreNetLoad                                                            false
+
+#**INFO: multi-cut via swapping will not be performed after routing.
+#**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+Begin checking placement ... (start mem=3064.5M, init mem=3096.5M)
+*info: Placed = 2475           (Fixed = 2475)
+*info: Unplaced = 34522       
+Placement Density:284.75%(87137/30600)
+Placement Density (including fixed std cells):278.03%(88291/31755)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=3064.5M)
+
+changeUseClockNetStatus Option :  -ignoreSkipRoutingNets -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=3064.5M) ***
+% Begin globalDetailRoute (date=09/26 21:38:55, mem=2901.1M)
+
+globalDetailRoute
+
+#Start globalDetailRoute on Fri Sep 26 21:38:55 2025
+#
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_rd_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_qspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_dspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_ddr_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_resetn_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[3] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (EMS-27) Message (NRIG-68) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (NRIG-153) NET clk has 10659 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET clk before continuing.
+#WARNING (NRIG-153) NET resetn has 247 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET resetn before continuing.
+#WARNING (NRIG-153) NET iomem_valid has 2 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_valid before continuing.
+#WARNING (NRIG-153) NET iomem_ready has 1 unplaced INSTANCE before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_ready before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[3] has 6 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[3] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[2] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[2] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[1] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[1] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[0] has 8 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[0] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[31] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[31] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[30] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[30] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[29] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[29] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[28] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[28] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[27] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[27] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[26] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[26] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[25] has 4 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[25] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[24] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[24] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[23] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[23] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[22] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[22] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[21] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[21] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[20] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[20] before continuing.
+#WARNING (EMS-27) Message (NRIG-153) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRIG-155) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+% End globalDetailRoute (date=09/26 21:38:55, total cpu=0:00:00.1, real=0:00:00.0, peak res=2901.1M, current mem=2901.1M)
+#Default setup view is reset to view_tc.
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2901.12 (MB), peak = 2969.09 (MB)
+#
+#  Scalability Statistics
+#
+#-----------------+---------+-------------+------------+
+#  routeDesign    | cpu time| elapsed time| scalability|
+#-----------------+---------+-------------+------------+
+#  Entire Command | 00:00:00|     00:00:00|         1.1|
+#-----------------+---------+-------------+------------+
+#
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   NRIG-68          133078  %s %s connected to routing %s %s is %s. ...
+WARNING   NRIG-153         34719  %s %s has %d unplaced %s%s before routin...
+ERROR     NRIG-155         34719  Place the instance for %s %s before cont...
+*** Message Summary: 167797 warning(s), 34719 error(s)
+
+#% End routeDesign (date=09/26 21:38:55, total cpu=0:00:00.3, real=0:00:00.0, peak res=2901.1M, current mem=2901.1M)
+0
+<CMD> place_opt_design
+#% Begin place_opt_design (date=09/26 21:39:53, mem=2901.1M)
+**INFO: User settings:
+setDesignMode -bottomRoutingLayer                                2
+setDesignMode -node                                              N7
+setDesignMode -process                                           7
+setDesignMode -topRoutingLayer                                   7
+setExtractRCMode -coupling_c_th                                  0.1
+setExtractRCMode -engine                                         preRoute
+setExtractRCMode -relative_c_th                                  1
+setExtractRCMode -total_c_th                                     0
+setDelayCalMode -engine                                          aae
+setDelayCalMode -ignoreNetLoad                                   false
+setScanReorderMode -msvRegrouping                                true
+setOptMode -opt_reclaim_area_weak_cell_recovery                  false
+setOptMode -opt_buffer_global_opt_compact_flow                   true
+setOptMode -opt_buffer_opt_timing_compact_flow                   true
+setOptMode -opt_exp_fix_sensitivity                              true
+setOptMode -opt_multi_bit_flop_merge_flow                        GlobalOpt
+setOptMode -opt_exp_flow_n5_speedup                              true
+setOptMode -opt_exp_route_type_relax_congestion_check_level      high
+setOptMode -opt_exp_setup_polishing_final_timing_jump            true
+setOptMode -opt_hold_target_slack                                0.02
+setOptMode -opt_timing_restructuring_effort                      medium
+setOptMode -opt_refine_place                                     false
+setPlaceMode -autoEnableFGCUnder10nm                             false
+setPlaceMode -autoEnableFGCUnder16nm                             false
+setPlaceMode -clusterFix                                         true
+setPlaceMode -exp_gigaplace_padding_adjustments_for_adv_nodes    true
+setPlaceMode -exp_slack_driven                                   true
+setPlaceMode -expAdvPinAccess                                    false
+setPlaceMode -expAutoPinAccessLayer                              false
+setPlaceMode -expHiddenFastMode                                  1
+setPlaceMode -expPaddingMinPadRatio                              1.125
+setPlaceMode -expPaddingPrepareDataMT                            true
+setPlaceMode -expTrimOptBeforeTDGP                               false
+setPlaceMode -ignoreLowEffortPathGroups                          false
+setPlaceMode -IOSlackAdjust                                      false
+setPlaceMode -ipReuseSKPTG                                       true
+setPlaceMode -ipScanReorderInOpt                                 true
+setPlaceMode -ipSolverStopCritJ89                                true
+setPlaceMode -ipTimingEffortLow                                  false
+setPlaceMode -NMPfixAreaCalcBug                                  1
+setPlaceMode -place_detail_activity_power_driven                 false
+setPlaceMode -place_detail_color_aware_legal                     false
+setPlaceMode -place_detail_dpt_flow                              true
+setPlaceMode -place_detail_drc_check_short_only                  true
+setPlaceMode -place_detail_exp_synthesis_mode                    true
+setPlaceMode -place_global_exp_adjust_low_bound                  -8
+setPlaceMode -place_global_exp_init_grid_speedup                 true
+setPlaceMode -place_global_exp_init_inst_and_net_speedup         true
+setPlaceMode -place_global_exp_skp_adjust_scale_mode             2
+setPlaceMode -place_global_exp_skp_adjust_scale_start_iteration  0
+setPlaceMode -place_global_exp_skp_adjust_scale_threshold_down   -80
+setPlaceMode -place_global_exp_skp_adjust_scale_threshold_up     0
+setPlaceMode -place_global_exp_skp_mt_enhancement                true
+setPlaceMode -place_global_exp_skp_support_aocv                  false
+setPlaceMode -place_global_exp_support_layer_assign              true
+setPlaceMode -resetCombineRFLevel                                1000
+setPlaceMode -RTCSpread                                          false
+setPlaceMode -tdgp0DelayModeFix                                  true
+setPlaceMode -tdgp_all_view_vsm                                  false
+setPlaceMode -tdgp_basic_pg                                      true
+setPlaceMode -tdgp_repeat_start_level                            0
+setPlaceMode -tdgpAdjustUCFactor                                 false
+setPlaceMode -tdgpForceSimplified                                true
+setPlaceMode -tdgpInitIgnoreNetLoad                              false
+setPlaceMode -tdgpMinUCFactor                                    0.5
+setPlaceMode -tdgpPack                                           true
+setPlaceMode -tdgpPackEndPoints                                  true
+setPlaceMode -tdgpParallelArcMergeFix                            true
+setPlaceMode -tdgpRealMaxUCFactor                                0.5
+setPlaceMode -tdgpRealSlackByFastProp                            true
+setPlaceMode -tdgpRestartFromSensPrecond                         false
+setPlaceMode -tdgpScaleUp                                        31
+setPlaceMode -tdgpSetEndPtSlew                                   false
+setPlaceMode -tdgpShiftMode                                      2
+setPlaceMode -tdgpSinglePinFixedNetWeight                        1.5
+setPlaceMode -tdgpSlackKeepTop                                   0
+setPlaceMode -tdgpSlackMarginCTEAdjust                           true
+setPlaceMode -tdgpSlackMarginKeepPositiveSoftPhaseSlack          true
+setPlaceMode -tdgpSlackMarginMode                                1
+setPlaceMode -tdgpSlackMarginPercentage                          1
+setPlaceMode -tdgpSlackMarginPreserve                            false
+setPlaceMode -tdgpSlackMarginScaleAdjustPower                    0.5
+setPlaceMode -tdgpThruLatch                                      false
+setPlaceMode -tdgpUseCTESlew                                     true
+setPlaceMode -tdgpViewPruning                                    true
+setPlaceMode -timingDriven                                       true
+setPlaceMode -trimView                                           allViews
+setPlaceMode -usePreconditioning                                 true
+setPlaceMode -VHFThreshold                                       2147483647
+setAnalysisMode -analysisType                                    single
+setAnalysisMode -checkType                                       setup
+setAnalysisMode -clkSrcPath                                      false
+setAnalysisMode -clockPropagation                                forcedIdeal
+
+*** place_opt_design #3 [begin] () : totSession cpu/real = 0:01:17.4/0:06:02.7 (0.2), mem = 3064.5M
+*** Starting GigaPlace ***
+-earlyGlobalBlockTracks {}                # string, default="", private
+-earlyGlobalCapacityScreen {}             # string, default="", private
+There is no track adjustment
+Starting place_opt_design V2 flow
+*** GlobalPlace #1 [begin] (place_opt_design #3) : totSession cpu/real = 0:01:17.5/0:06:02.7 (0.2), mem = 3096.5M
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 0 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:03.6) ***
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Deleted 0 physical inst  (cell - / prefix -).
+Did not delete 2475 physical insts as they were marked preplaced.
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+No user-set net weight.
+Net fanout histogram:
+2		: 19729 (57.1%) nets
+3		: 10184 (29.5%) nets
+4     -	14	: 3966 (11.5%) nets
+15    -	39	: 621 (1.8%) nets
+40    -	79	: 36 (0.1%) nets
+80    -	159	: 3 (0.0%) nets
+160   -	319	: 35 (0.1%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 1 (0.0%) nets
+Scan chains were not defined.
+#std cell=36997 (2475 fixed + 34522 movable) #buf cell=0 #inv cell=10312 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=34575 #term=133055 #term/net=3.85, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=121
+stdCell: 36997 single + 0 double + 0 multi
+Total standard cell length = 81.7517 (mm), area = 0.0883 (mm^2)
+Average module density = 2.848.
+Density for the design = 2.848.
+       = stdcell_area 373530 sites (87137 um^2) / alloc_area 131175 sites (30601 um^2).
+Pin Density = 0.9774.
+            = total # of pins 133055 / total area 136125.
+**ERROR: (IMPSP-190):	Design has util 284.8% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+**placeDesign ... cpu = 0: 0: 4, real = 0: 0: 2, mem = 3127.2M **
+*** GlobalPlace #1 [finish] (place_opt_design #3) : cpu/real = 0:00:04.1/0:00:01.7 (2.3), totSession cpu/real = 0:01:21.6/0:06:04.5 (0.2), mem = 3127.2M
+Enable CTE adjustment.
+Enable Layer aware incrSKP.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2908.3M, totSessionCpu=0:01:22 **
+**ERROR: Design must be placed before running "optDesign"
+**ERROR: Design must be placed before running "optDesign"
+**place_opt_design ... cpu = 0:00:04, real = 0:00:02, mem = 3127.2M **
+*** Finished GigaPlace ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSP-190            1  Design has util %.1f%% > 100%%, placer c...
+*** Message Summary: 0 warning(s), 1 error(s)
+
+*** place_opt_design #3 [finish] () : cpu/real = 0:00:04.2/0:00:01.9 (2.3), totSession cpu/real = 0:01:21.6/0:06:04.5 (0.2), mem = 3127.2M
+#% End place_opt_design (date=09/26 21:39:55, total cpu=0:00:04.2, real=0:00:02.0, peak res=3015.5M, current mem=2908.3M)
+1
+<CMD> setTieHiLoMode -maxFanout 5
+<CMD> addTieHiLo -prefix TIE -cell {TIELOx1_ASAP7_75t_SL TIEHIx1_ASAP7_75t_SL}
+**ERROR: (IMPSP-503):	Design must be placed before running "addTieHiLo -prefix TIE -cell {TIELOx1_ASAP7_75t_SL TIEHIx1_ASAP7_75t_SL}".
+
+<CMD> clock_opt_design
+*** clock_opt_design #1 [begin] () : totSession cpu/real = 0:01:23.0/0:06:33.9 (0.2), mem = 3127.2M
+**INFO: User's settings:
+setOptMode -opt_reclaim_area_weak_cell_recovery              false
+setOptMode -opt_buffer_global_opt_compact_flow               true
+setOptMode -opt_buffer_opt_timing_compact_flow               true
+setOptMode -opt_exp_fix_sensitivity                          true
+setOptMode -opt_multi_bit_flop_merge_flow                    GlobalOpt
+setOptMode -opt_exp_flow_n5_speedup                          true
+setOptMode -opt_exp_route_type_relax_congestion_check_level  high
+setOptMode -opt_exp_setup_polishing_final_timing_jump        true
+setOptMode -opt_hold_target_slack                            0.02
+setOptMode -opt_timing_restructuring_effort                  medium
+setOptMode -opt_refine_place                                 false
+
+Hard fence disabled
+*** Starting refinePlace (0:01:23 mem=3127.2M) ***
+**WARN: (IMPSP-2022):	No instances to legalize in design.
+Type 'man IMPSP-2022' for more detail.
+
+Starting Small incrNP...
+Skipped incrNP (cpu=0:00:00.0, real=0:00:00.0, mem=3127.2M)
+End of Small incrNP (cpu=0:00:00.0, real=0:00:00.0)
+Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3127.2MB
+*** Finished refinePlace (0:01:23 mem=3127.2M) ***
+ccopt_args: 
+Runtime...
+(clock_opt_design): CTS Engine: auto. Used Spec: CCOPT spec from create_ccopt_clock_tree_spec.
+(clock_opt_design): create_ccopt_clock_tree_spec
+Creating clock tree spec for modes (timing configs): sdc
+extract_clock_generator_skew_groups=true: create_ccopt_clock_tree_spec will generate skew groups with a name prefix of "_clock_gen" to balance clock generator connected flops with the clock generator they drive.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Ignoring AAE DB Resetting ...
+Analyzing clock structure...
+Analyzing clock structure done.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Extracting original clock gating for clk...
+  clock_tree clk contains 10659 sinks and 0 clock gates.
+Extracting original clock gating for clk done.
+The skew group clk/sdc was created. It contains 10659 sinks and 1 sources.
+Checking clock tree convergence...
+Checking clock tree convergence done.
+Placement constraints of type 'region' or 'fence' will not be downgraded to 'guide' because the property change_fences_to_guides has been set to false.
+Set place::cacheFPlanSiteMark to 1
+'setDesignMode -flowEffort standard' => 'setOptMode -usefulSkewCCOpt standard' 
+Using CCOpt effort standard.
+Updating ideal nets and annotations...
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Ignoring AAE DB Resetting ...
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Clock tree spec update: Ideal nets, transition and delay annotations were updated to match active timing constraints.
+Updating ideal nets and annotations done. (took cpu=0:00:02.4 real=0:00:01.4)
+CCOpt::Phase::Initialization...
+Check Prerequisites...
+**ERROR: (IMPCCOPT-4254):	Design must be placed before running 'ccopt_check_prerequisites_internal'.
+Check Prerequisites interrupted. (took cpu=0:00:00.0 real=0:00:00.0)
+CCOpt::Phase::Initialization interrupted. (took cpu=0:00:00.0 real=0:00:00.0)
+**ERROR: (IMPCCOPT-2196):	Cannot run ccopt_design because the command prerequisites were not met. Review the previous error messages for more details about the failure.
+Set place::cacheFPlanSiteMark to 0
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPCCOPT-2196        1  Cannot run ccopt_design because the comm...
+ERROR     IMPCCOPT-4254        1  Design must be placed before running '%s...
+*** Message Summary: 0 warning(s), 2 error(s)
+
+*** clock_opt_design #1 [finish] () : cpu/real = 0:00:05.8/0:00:03.7 (1.5), totSession cpu/real = 0:01:28.8/0:06:37.7 (0.2), mem = 3127.2M
+
+<CMD> routeDesign
+#% Begin routeDesign (date=09/26 21:40:39, mem=2928.8M)
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2928.80 (MB), peak = 3015.52 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+**INFO: User settings:
+setNanoRouteMode -route_detail_use_min_spacing_for_blockage                               auto
+setNanoRouteMode -route_route_side                                                        front
+setNanoRouteMode -route_extract_third_party_compatible                                    false
+setNanoRouteMode -route_global_exp_timing_driven_use_tif_timing_engine_for_import_design  true
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer                              2
+setNanoRouteMode -route_exp_design_mode_top_routing_layer                                 7
+setNanoRouteMode -route_strict_honor_route_rule                                           false
+setDesignMode -bottomRoutingLayer                                                         2
+setDesignMode -node                                                                       N7
+setDesignMode -process                                                                    7
+setDesignMode -topRoutingLayer                                                            7
+setExtractRCMode -coupling_c_th                                                           0.1
+setExtractRCMode -engine                                                                  preRoute
+setExtractRCMode -relative_c_th                                                           1
+setExtractRCMode -total_c_th                                                              0
+setDelayCalMode -engine                                                                   aae
+setDelayCalMode -ignoreNetLoad                                                            false
+
+#**INFO: multi-cut via swapping will not be performed after routing.
+#**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+Begin checking placement ... (start mem=3127.2M, init mem=3127.2M)
+*info: Placed = 2475           (Fixed = 2475)
+*info: Unplaced = 34522       
+Placement Density:284.75%(87137/30600)
+Placement Density (including fixed std cells):278.03%(88291/31755)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=3095.2M)
+
+changeUseClockNetStatus Option :  -ignoreSkipRoutingNets -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=3095.2M) ***
+% Begin globalDetailRoute (date=09/26 21:40:39, mem=2934.9M)
+
+globalDetailRoute
+
+#Start globalDetailRoute on Fri Sep 26 21:40:39 2025
+#
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_tag_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_rd_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_qspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_dspi_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_xfer_ddr_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_resetn_reg connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[3] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[2] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[1] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_obuffer_reg[0] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[7] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[6] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[5] connected to routing NET clk is unplaced. 
+#WARNING (NRIG-68) INSTANCE spimemio_xfer_ibuffer_reg[4] connected to routing NET clk is unplaced. 
+#WARNING (EMS-27) Message (NRIG-68) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (NRIG-153) NET clk has 10659 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET clk before continuing.
+#WARNING (NRIG-153) NET resetn has 247 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET resetn before continuing.
+#WARNING (NRIG-153) NET iomem_valid has 2 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_valid before continuing.
+#WARNING (NRIG-153) NET iomem_ready has 1 unplaced INSTANCE before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_ready before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[3] has 6 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[3] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[2] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[2] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[1] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[1] before continuing.
+#WARNING (NRIG-153) NET iomem_wstrb[0] has 8 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_wstrb[0] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[31] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[31] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[30] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[30] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[29] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[29] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[28] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[28] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[27] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[27] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[26] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[26] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[25] has 4 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[25] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[24] has 3 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[24] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[23] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[23] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[22] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[22] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[21] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[21] before continuing.
+#WARNING (NRIG-153) NET iomem_addr[20] has 7 unplaced INSTANCEs before routing.
+#ERROR (NRIG-155) Place the instance for NET iomem_addr[20] before continuing.
+#WARNING (EMS-27) Message (NRIG-153) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRIG-155) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+% End globalDetailRoute (date=09/26 21:40:39, total cpu=0:00:00.1, real=0:00:00.0, peak res=2934.9M, current mem=2934.9M)
+#Default setup view is reset to view_tc.
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2934.92 (MB), peak = 3015.52 (MB)
+#
+#  Scalability Statistics
+#
+#-----------------+---------+-------------+------------+
+#  routeDesign    | cpu time| elapsed time| scalability|
+#-----------------+---------+-------------+------------+
+#  Entire Command | 00:00:00|     00:00:00|         1.1|
+#-----------------+---------+-------------+------------+
+#
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   NRIG-68          133078  %s %s connected to routing %s %s is %s. ...
+WARNING   NRIG-153         34719  %s %s has %d unplaced %s%s before routin...
+ERROR     NRIG-155         34719  Place the instance for %s %s before cont...
+*** Message Summary: 167797 warning(s), 34719 error(s)
+
+#% End routeDesign (date=09/26 21:40:39, total cpu=0:00:00.3, real=0:00:00.0, peak res=2934.9M, current mem=2934.9M)
+0
+<CMD> restoreDesign
+#% Begin load design ... (date=09/26 21:40:52, mem=2935.0M)
+
+
+ERROR: **ERROR: (IMPSYT-7298):	Argument {lib cell view} is required with -cellview option of restoreDesign command.
+
+**ERROR: (IMPSYT-7298):	Argument {lib cell view} is required with -cellview option of restoreDesign command.
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 36)
+
+**ERROR: (IMPSYT-7298):	Argument {lib cell view} is required with #CUI#-cellview#oa_lib_cell_view# option of #CUI#restoreDesign#read_db# command.
+<CMD> restoreDesign ../db/picosoc_placed
+% Begin load design ... (date=09/26 21:41:22, mem=2935.0M)
+**ERROR: (IMPSYT-7338):	The specified design session directory '/home/kevinlevin/Projects/RISC-V/db/picosoc_placed' could not be located as specified. Check your file system, correct the location, and try restoring the design again.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 36)
+
+

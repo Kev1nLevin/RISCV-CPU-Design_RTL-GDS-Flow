@@ -1,0 +1,1768 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.14-s088_1, built Fri Feb 28 12:25:44 PST 2025
+Options:	-files ../scripts/innovus.tcl 
+Date:		Fri Sep 26 21:31:57 2025
+Host:		raindrop (x86_64 w/Linux 5.14.0-570.44.1.el9_6.x86_64) (4cores*8cpus*Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 8192KB)
+OS:		Red Hat Enterprise Linux 9.6 (Plow)
+
+License:
+		[21:31:57.286617] Configured Lic search path (23.02-s006): /home/kevinlevin/cadence/license.dat
+
+		invs	Innovus Implementation System	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (46 mbytes). Set global soft_stack_size_limit to change the value.
+Info: Process UID = 19188 / 1ffb3f68-57af-4445-8fad-180cee691cab / LtypjxKVOJ
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+[INFO] Loading PVS 22.20 fill procedures
+Sourcing file "../scripts/innovus.tcl" ...
+source ../scripts/innovus.tcl
+<CMD> set init_design_uniquify 1
+<CMD> set init_verilog ../run/netlist.v
+<CMD> set init_design_netlisttype Verilog
+<CMD> set init_design_settop 1
+<CMD> set init_top_cell picosoc
+<CMD> set init_lef_file {../techlef//asap7_tech_4x_201209.lef ../lef/scaled//asap7sc7p5t_28_L_4x_220121a.lef ../lef/scaled//asap7sc7p5t_28_SL_4x_220121a.lef ../lef/scaled//asap7sc7p5t_28_R_4x_220121a.lef}
+<CMD> set fp_core_cntl aspect
+<CMD> set fp_aspect_ratio 1.0000
+<CMD> set extract_shrink_factor 1.0
+<CMD> set init_assign_buffer 0
+<CMD> set init_pwr_net VDD
+<CMD> set init_gnd_net VSS
+<CMD> set init_cpf_file {}
+<CMD> set init_mmmc_file ../scripts/picosoc.mmmc
+<CMD> init_design
+#% Begin Load MMMC data ... (date=09/26 21:32:16, mem=1898.7M)
+#% End Load MMMC data ... (date=09/26 21:32:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1900.1M, current mem=1900.1M)
+rc_typ_25
+**ERROR: (IMPSYT-16038):	The specified file '../lef/scaled//asap7sc7p5t_28_R_4x_220121a.lef' could not be found. Check your file system, correct the file name.
+
+Loading LEF file ../techlef/asap7_tech_4x_201209.lef ...
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_L_4x_220121a.lef ...
+Set DBUPerIGU to M1 pitch 576.
+
+Loading LEF file ../lef/scaled/asap7sc7p5t_28_SL_4x_220121a.lef ...
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from ../scripts/picosoc.mmmc
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib' ...
+Read 42 cells in library 'asap7sc7p5t_AO_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_INVBUF_LVT_TT_nldm_220122.lib' ...
+Read 37 cells in library 'asap7sc7p5t_INVBUF_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib' ...
+Read 34 cells in library 'asap7sc7p5t_OA_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib' ...
+Read 33 cells in library 'asap7sc7p5t_SEQ_LVT_TT_nldm_220123' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib' ...
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib, Line 11387)
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib, Line 14287)
+Read 56 cells in library 'asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib' ...
+Read 42 cells in library 'asap7sc7p5t_AO_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_INVBUF_SLVT_TT_nldm_220122.lib' ...
+Read 37 cells in library 'asap7sc7p5t_INVBUF_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib' ...
+Read 34 cells in library 'asap7sc7p5t_OA_SLVT_TT_nldm_211120' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib' ...
+Read 33 cells in library 'asap7sc7p5t_SEQ_SLVT_TT_nldm_220123' 
+Reading tc timing library '/home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib' ...
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib, Line 11387)
+**WARN: (TECHLIB-1277):	The attribute 'input_signal_level' has been defined for output pin 'CON'. 'input_signal_level' cannot be defined at this level and is being ignored. (File /home/kevinlevin/Projects/RISC-V/lib/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib, Line 14287)
+Read 56 cells in library 'asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120' 
+*** End library_loading (cpu=0.09min, real=0.08min, mem=164.0M, fe_cpu=0.68min, fe_real=0.40min, fe_mem=1951.4M) ***
+#% Begin Load netlist data ... (date=09/26 21:32:21, mem=1921.7M)
+*** Begin netlist parsing (mem=1951.4M) ***
+Created 404 new cells from 10 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '../run/netlist.v'
+
+*** Memory Usage v#2 (Current mem = 1951.434M, initial mem = 839.773M) ***
+*** End netlist parsing (cpu=0:00:00.2, real=0:00:01.0, mem=1951.4M) ***
+#% End Load netlist data ... (date=09/26 21:32:22, total cpu=0:00:00.3, real=0:00:01.0, peak res=1968.8M, current mem=1968.8M)
+Set top cell to picosoc.
+Hooked 404 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell picosoc ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+Set DBUPerIGU to techSite asap7sc7p5t width 864.
+** info: there are 425 modules.
+** info: there are 34528 stdCell insts.
+** info: there are 34528 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1975.434M, initial mem = 839.773M) ***
+Start create_tracks
+Extraction setup Started for TopCell picosoc 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Importing multi-corner technology file(s) for preRoute extraction...
+../qrc/qrcTechFile_typ03_scaled4xV06
+Generating auto layer map file.
+
+Completed (cpu: 0:00:02.7 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_tc
+    RC-Corner Name        : rc_typ_25
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '../qrc/qrcTechFile_typ03_scaled4xV06'
+Updating RC Grid density data for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '../sdc/picorv32.sdc' ...
+Current (total cpu=0:00:45.0, real=0:00:29.0, peak res=2438.8M, current mem=2438.8M)
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'picorv32' (File ../sdc/picorv32.sdc, Line 5).
+
+**ERROR: (TCLCMD-917):	Cannot find 'designs' that match 'picorv32' (File ../sdc/picorv32.sdc, Line 5).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_ready' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_rdata[*]' (File ../sdc/picorv32.sdc, Line 14).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'mem_ready mem_rdata[*]' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 14).
+
+**ERROR: (TCLNL-312):	set_input_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 14).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_valid' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_instr' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_addr[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_wdata[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'mem_wstrb[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'mem_valid mem_instr mem_addr[*] mem_wdata[*] mem_wstrb[*]' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 17).
+
+**ERROR: (TCLNL-312):	set_output_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 17).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'irq[*]' (File ../sdc/picorv32.sdc, Line 20).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'irq[*]' (File ../sdc/picorv32.sdc, Line 20).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 20).
+
+**ERROR: (TCLNL-312):	set_input_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 20).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'eoi[*]' (File ../sdc/picorv32.sdc, Line 21).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'eoi[*]' (File ../sdc/picorv32.sdc, Line 21).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '' (File ../sdc/picorv32.sdc, Line 21).
+
+**ERROR: (TCLNL-312):	set_output_delay: Invalid list of pins: '' (File ../sdc/picorv32.sdc, Line 21).
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'trap' (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLCMD-917):	Cannot find 'ports' that match 'trap' (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLNL-305):	set_false_path: empty list of pins passed (File ../sdc/picorv32.sdc, Line 24).
+
+**ERROR: (TCLCMD-1170):	Invalid path description specified for command set_false_path (File ../sdc/picorv32.sdc, Line 24).
+
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_output_delay                                  | 0              | 2              
+set_input_delay                                   | 0              | 2              
+set_false_path                                    | 1              | 1              
+create_clock                                      | 1              | 0              
+get_ports                                         | 7              | 0              
+current_design                                    | 0              | 1              
+------------------------------------------------------------------------------------
+INFO (CTE): Reading of timing constraints file ../sdc/picorv32.sdc completed, with 15 Warnings and 12 Errors.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2472.1M, current mem=2472.1M)
+Current (total cpu=0:00:45.1, real=0:00:29.0, peak res=2472.1M, current mem=2472.1M)
+Total number of combinational cells: 338
+Total number of sequential cells: 66
+Total number of tristate cells: 0
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFx10_ASAP7_75t_SL BUFx12_ASAP7_75t_SL BUFx12f_ASAP7_75t_SL BUFx16f_ASAP7_75t_SL BUFx24_ASAP7_75t_SL BUFx2_ASAP7_75t_SL BUFx3_ASAP7_75t_SL BUFx4_ASAP7_75t_SL BUFx5_ASAP7_75t_SL BUFx4f_ASAP7_75t_SL BUFx6f_ASAP7_75t_SL BUFx8_ASAP7_75t_SL HB1xp67_ASAP7_75t_SL HB2xp67_ASAP7_75t_SL BUFx10_ASAP7_75t_L BUFx12_ASAP7_75t_L BUFx12f_ASAP7_75t_L BUFx16f_ASAP7_75t_L BUFx24_ASAP7_75t_L BUFx2_ASAP7_75t_L BUFx3_ASAP7_75t_L BUFx4_ASAP7_75t_L BUFx5_ASAP7_75t_L BUFx4f_ASAP7_75t_L BUFx6f_ASAP7_75t_L BUFx8_ASAP7_75t_L HB1xp67_ASAP7_75t_L
+Total number of usable buffers: 27
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CKINVDCx10_ASAP7_75t_SL CKINVDCx12_ASAP7_75t_SL CKINVDCx11_ASAP7_75t_SL CKINVDCx14_ASAP7_75t_SL CKINVDCx16_ASAP7_75t_SL CKINVDCx20_ASAP7_75t_SL CKINVDCx8_ASAP7_75t_SL CKINVDCx5p33_ASAP7_75t_SL CKINVDCx6p67_ASAP7_75t_SL CKINVDCx9p33_ASAP7_75t_SL INVx11_ASAP7_75t_SL INVx13_ASAP7_75t_SL INVx1_ASAP7_75t_SL INVx2_ASAP7_75t_SL INVx3_ASAP7_75t_SL INVx4_ASAP7_75t_SL INVx5_ASAP7_75t_SL INVx6_ASAP7_75t_SL INVx8_ASAP7_75t_SL INVxp67_ASAP7_75t_SL INVxp33_ASAP7_75t_SL CKINVDCx10_ASAP7_75t_L CKINVDCx12_ASAP7_75t_L CKINVDCx11_ASAP7_75t_L CKINVDCx14_ASAP7_75t_L CKINVDCx16_ASAP7_75t_L CKINVDCx20_ASAP7_75t_L CKINVDCx8_ASAP7_75t_L CKINVDCx5p33_ASAP7_75t_L CKINVDCx6p67_ASAP7_75t_L CKINVDCx9p33_ASAP7_75t_L INVx11_ASAP7_75t_L INVx13_ASAP7_75t_L INVx1_ASAP7_75t_L INVx2_ASAP7_75t_L INVx3_ASAP7_75t_L INVx4_ASAP7_75t_L INVx5_ASAP7_75t_L INVx6_ASAP7_75t_L INVx8_ASAP7_75t_L INVxp67_ASAP7_75t_L INVxp33_ASAP7_75t_L
+Total number of usable inverters: 42
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: HB3xp67_ASAP7_75t_SL HB4xp67_ASAP7_75t_SL HB2xp67_ASAP7_75t_L HB3xp67_ASAP7_75t_L HB4xp67_ASAP7_75t_L
+Total number of identified usable delay cells: 5
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=09/26 21:32:26, mem=2474.4M)
+#% End Load MMMC data post ... (date=09/26 21:32:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=2474.4M, current mem=2474.4M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSYT-16038         1  The specified file '%s' could not be fou...
+WARNING   TCLCMD-513          15  The software could not find a matching o...
+ERROR     TCLCMD-917           6  Cannot find '%s' that match '%s'         
+ERROR     TCLCMD-1170          1  Invalid path description specified for c...
+ERROR     TCLNL-305            1  %s: empty list of pins passed            
+ERROR     TCLNL-312            4  %s: Invalid list of pins: '%s'           
+WARNING   TECHLIB-1277         4  The %s '%s' has been defined for %s %s '...
+*** Message Summary: 19 warning(s), 13 error(s)
+
+<CMD> setDesignMode -process 7 -node N7
+##  Process: 7             (User Set)               
+##     Node: N7            (User Set)           
+Applying the recommended capacitance filtering threshold values for 7nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'medium'.
+<CMD> setMultiCpuUsage -localCpu 8
+<CMD> setDesignMode -bottomRoutingLayer 2
+<CMD> setDesignMode -topRoutingLayer 7
+<CMD> globalNetConnect VDD -type pgpin -pin VDD -inst *
+<CMD> globalNetConnect VSS -type pgpin -pin VSS -inst *
+<CMD> floorPlan -site asap7sc7p5t -s 178.2 178.2 6.22 6.22 6.22 6.22 -noSnap
+**WARN: (IMPFP-3300):	FPlan core utilization is greater than 1.
+Start create_tracks
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+<CMD> addWellTap -cell TAPCELL_ASAP7_75t_L -cellInterval 12.960 -inRowOffset 1.296
+Multithreaded Timing Analysis is initialized with 8 threads
+
+Estimated cell power/ground rail width = 0.135 um
+**WARN: (IMPSP-378):	Center of Cell XOR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XOR2x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XNOR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell XNOR2x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell TIELOx1_ASAP7_75t_SL's M1(1) Pin 'L' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell TIEHIx1_ASAP7_75t_SL's M1(1) Pin 'H' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx4_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx3_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx2_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFLx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx4_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx3_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell SDFHx2_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR5x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR3x4_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR3x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR2x6_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OR2x4_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OAI333xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (IMPSP-378):	Center of Cell OAI331xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  You should mark the cell dont_use.
+**WARN: (EMS-27):	Message (IMPSP-378) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+WARNING (IMPSP-382): Found 304 cells with pin-to-track misalignment. All floorplan's track offset and cell's pin-offsets did not allow any alignment.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell INVx1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AND2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OAI31xp33_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR3x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AND2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell OR2x2_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell DFFHQNx1_ASAP7_75t_SL's M1(1) Pin 'QN' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.0360 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (IMPSP-377):	Center of Cell AO22x1_ASAP7_75t_SL's M1(1) Pin 'Y' does not fall on any existing track, given the current track offset of 0.0000 micron.  The expected track offset is 0.1080 micron.
+Type 'man IMPSP-377' for more detail.
+**WARN: (EMS-27):	Message (IMPSP-377) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+For 2475 new insts, Inserted 2475 well-taps <TAPCELL_ASAP7_75t_L> cells (prefix WELLTAP).
+<CMD> add_tracks -snap_m1_track_to_cell_pins
+Start create_tracks
+<CMD> add_tracks -mode replace -offsets {M5 vertical 0}
+Start create_tracks
+<CMD> deleteAllFPObjects
+There is no pin guide defined.
+**WARN: (IMPFP-6001):	NO matching routing blockage found. Nothing deleted. 
+There is no pin blockage which matches the wildcard name [*].
+<CMD> addWellTap -cell TAPCELL_ASAP7_75t_L -cellInterval 12.960 -inRowOffset 1.296
+For 2475 new insts, Inserted 2475 well-taps <TAPCELL_ASAP7_75t_L> cells (prefix WELLTAP).
+<CMD> setPinAssignMode -pinEditInBatch true
+<CMD> editPin -fixOverlap 1 -unit MICRON -spreadDirection clockwise -side Left -layer 3 -spreadType center -spacing 2.0 -pin { clk resetn iomem_ready ser_rx irq_5 irq_6 irq_7  flash_io0_di flash_io1_di flash_io2_di flash_io3_di }
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Successfully spread [11] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2736.6M).
+<CMD> editPin -fixOverlap 1 -unit MICRON -spreadDirection clockwise -side Right -layer 3 -spreadType center -spacing 2.0 -pin { iomem_valid  iomem_wstrb[*] iomem_addr[*] iomem_wdata[*] iomem_rdata[*]  ser_tx flash_csb flash_clk  flash_io0_oe flash_io1_oe flash_io2_oe flash_io3_oe  flash_io0_do flash_io1_do flash_io2_do flash_io3_do }
+Selected [112] pin for spreading. Could not spread (18 out of 112) pins, either because space provided for spreading pins are less than required or because of constraints on the selected pins or because of some blockage (pin blockage, routing blockage, power stripes etc.) on the selected region.
+
+Following pins are not spread:
+  iomem_valid
+  iomem_wstrb[3]
+  iomem_wstrb[2]
+  iomem_wstrb[1]
+  iomem_wstrb[0]
+  iomem_addr[31]
+  iomem_addr[30]
+  iomem_addr[29]
+  iomem_addr[28]
+  flash_clk
+  flash_io0_oe
+  flash_io1_oe
+  flash_io2_oe
+  flash_io3_oe
+  flash_io0_do
+  flash_io1_do
+  flash_io2_do
+  flash_io3_do
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2736.6M).
+<CMD> editPin -snap TRACK -pin *
+Updated attributes of 123 pin(s) of partition picosoc
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2736.6M).
+<CMD> setPinAssignMode -pinEditInBatch false
+<CMD> legalizePin
+#% Begin legalizePin (date=09/26 21:32:27, mem=2259.1M)
+
+Start pin legalization for the partition [picosoc]:
+Moving Pin [clk] to LEGAL location (   0.000   85.144 4 )
+Moving Pin [resetn] to LEGAL location (   0.000   87.220 2 )
+Moving Pin [iomem_ready] to LEGAL location (   0.000   89.176 4 )
+Moving Pin [iomem_addr[27]] to LEGAL location ( 190.640  189.208 2 )
+Moving Pin [iomem_addr[26]] to LEGAL location ( 190.640  187.192 2 )
+Moving Pin [iomem_addr[25]] to LEGAL location ( 190.640  185.176 2 )
+Moving Pin [iomem_addr[24]] to LEGAL location ( 190.640  183.160 2 )
+Moving Pin [iomem_addr[23]] to LEGAL location ( 190.640  181.180 2 )
+Moving Pin [iomem_addr[22]] to LEGAL location ( 190.640  179.200 2 )
+Moving Pin [iomem_addr[21]] to LEGAL location ( 190.640  177.184 2 )
+Moving Pin [iomem_addr[20]] to LEGAL location ( 190.640  175.168 2 )
+Moving Pin [iomem_addr[19]] to LEGAL location ( 190.640  173.152 2 )
+Moving Pin [iomem_addr[18]] to LEGAL location ( 190.640  171.136 2 )
+Moving Pin [iomem_addr[17]] to LEGAL location ( 190.640  169.120 2 )
+Moving Pin [iomem_addr[16]] to LEGAL location ( 190.640  167.128 4 )
+Moving Pin [iomem_addr[15]] to LEGAL location ( 190.640  165.016 4 )
+Moving Pin [iomem_addr[14]] to LEGAL location ( 190.640  163.000 2 )
+Moving Pin [iomem_addr[13]] to LEGAL location ( 190.640  160.984 2 )
+Moving Pin [iomem_addr[12]] to LEGAL location ( 190.640  158.968 2 )
+Moving Pin [iomem_addr[11]] to LEGAL location ( 190.640  156.952 2 )
+Moving Pin [iomem_addr[10]] to LEGAL location ( 190.640  154.936 2 )
+Moving Pin [iomem_addr[9]] to LEGAL location ( 190.640  152.920 2 )
+Moving Pin [iomem_addr[8]] to LEGAL location ( 190.640  150.940 2 )
+Moving Pin [iomem_addr[7]] to LEGAL location ( 190.640  148.960 2 )
+Moving Pin [iomem_addr[6]] to LEGAL location ( 190.640  146.944 2 )
+Moving Pin [iomem_addr[5]] to LEGAL location ( 190.640  144.928 2 )
+Moving Pin [iomem_addr[4]] to LEGAL location ( 190.640  142.912 2 )
+Moving Pin [iomem_addr[3]] to LEGAL location ( 190.640  140.896 2 )
+Moving Pin [iomem_addr[2]] to LEGAL location ( 190.640  138.880 2 )
+Moving Pin [iomem_addr[1]] to LEGAL location ( 190.640  136.792 4 )
+Moving Pin [iomem_addr[0]] to LEGAL location ( 190.640  134.872 4 )
+Moving Pin [iomem_wdata[31]] to LEGAL location ( 190.640  132.760 2 )
+Moving Pin [iomem_wdata[30]] to LEGAL location ( 190.640  130.744 2 )
+Moving Pin [iomem_wdata[29]] to LEGAL location ( 190.640  128.728 2 )
+Moving Pin [iomem_wdata[28]] to LEGAL location ( 190.640  126.712 2 )
+Moving Pin [iomem_wdata[27]] to LEGAL location ( 190.640  124.696 2 )
+Moving Pin [iomem_wdata[26]] to LEGAL location ( 190.640  122.680 2 )
+Moving Pin [iomem_wdata[25]] to LEGAL location ( 190.640  120.700 2 )
+Moving Pin [iomem_wdata[24]] to LEGAL location ( 190.640  118.720 2 )
+Moving Pin [iomem_wdata[23]] to LEGAL location ( 190.640  116.704 2 )
+Moving Pin [iomem_wdata[22]] to LEGAL location ( 190.640  114.688 2 )
+Moving Pin [iomem_wdata[21]] to LEGAL location ( 190.640  112.672 2 )
+Moving Pin [iomem_wdata[20]] to LEGAL location ( 190.640  110.656 2 )
+Moving Pin [iomem_wdata[19]] to LEGAL location ( 190.640  108.640 2 )
+Moving Pin [iomem_wdata[18]] to LEGAL location ( 190.640  106.648 4 )
+Moving Pin [iomem_wdata[17]] to LEGAL location ( 190.640  104.536 4 )
+Moving Pin [iomem_wdata[16]] to LEGAL location ( 190.640  102.520 2 )
+Moving Pin [iomem_wdata[15]] to LEGAL location ( 190.640  100.504 2 )
+Moving Pin [iomem_wdata[14]] to LEGAL location ( 190.640   98.488 2 )
+Moving Pin [iomem_wdata[13]] to LEGAL location ( 190.640   96.472 2 )
+Moving Pin [iomem_wdata[12]] to LEGAL location ( 190.640   94.456 2 )
+Moving Pin [iomem_wdata[11]] to LEGAL location ( 190.640   92.440 2 )
+Moving Pin [iomem_wdata[10]] to LEGAL location ( 190.640   90.460 2 )
+Moving Pin [iomem_wdata[9]] to LEGAL location ( 190.640   88.480 2 )
+Moving Pin [iomem_wdata[8]] to LEGAL location ( 190.640   86.464 2 )
+Moving Pin [iomem_wdata[7]] to LEGAL location ( 190.640   84.448 2 )
+Moving Pin [iomem_wdata[6]] to LEGAL location ( 190.640   82.432 2 )
+Moving Pin [iomem_wdata[5]] to LEGAL location ( 190.640   80.416 2 )
+Moving Pin [iomem_wdata[4]] to LEGAL location ( 190.640   78.400 2 )
+Moving Pin [iomem_wdata[3]] to LEGAL location ( 190.640   76.312 4 )
+Moving Pin [iomem_wdata[2]] to LEGAL location ( 190.640   74.392 4 )
+Moving Pin [iomem_wdata[1]] to LEGAL location ( 190.640   72.280 2 )
+Moving Pin [iomem_wdata[0]] to LEGAL location ( 190.640   70.264 2 )
+Moving Pin [iomem_rdata[31]] to LEGAL location ( 190.640   68.248 2 )
+Moving Pin [iomem_rdata[30]] to LEGAL location ( 190.640   66.232 2 )
+Moving Pin [iomem_rdata[29]] to LEGAL location ( 190.640   64.216 2 )
+Moving Pin [iomem_rdata[28]] to LEGAL location ( 190.640   62.200 2 )
+Moving Pin [iomem_rdata[27]] to LEGAL location ( 190.640   60.220 2 )
+Moving Pin [iomem_rdata[26]] to LEGAL location ( 190.640   58.240 2 )
+Moving Pin [iomem_rdata[25]] to LEGAL location ( 190.640   56.224 2 )
+Moving Pin [iomem_rdata[24]] to LEGAL location ( 190.640   54.208 2 )
+Moving Pin [iomem_rdata[23]] to LEGAL location ( 190.640   52.192 2 )
+Moving Pin [iomem_rdata[22]] to LEGAL location ( 190.640   50.176 2 )
+Moving Pin [iomem_rdata[21]] to LEGAL location ( 190.640   48.160 2 )
+Moving Pin [iomem_rdata[20]] to LEGAL location ( 190.640   46.168 4 )
+Moving Pin [iomem_rdata[19]] to LEGAL location ( 190.640   44.056 4 )
+Moving Pin [iomem_rdata[18]] to LEGAL location ( 190.640   42.040 2 )
+Moving Pin [iomem_rdata[17]] to LEGAL location ( 190.640   40.024 2 )
+Moving Pin [iomem_rdata[16]] to LEGAL location ( 190.640   38.008 2 )
+Moving Pin [iomem_rdata[15]] to LEGAL location ( 190.640   35.992 2 )
+Moving Pin [iomem_rdata[14]] to LEGAL location ( 190.640   33.976 2 )
+Moving Pin [iomem_rdata[13]] to LEGAL location ( 190.640   31.960 2 )
+Moving Pin [iomem_rdata[12]] to LEGAL location ( 190.640   29.980 2 )
+Moving Pin [iomem_rdata[11]] to LEGAL location ( 190.640   28.000 2 )
+Moving Pin [iomem_rdata[10]] to LEGAL location ( 190.640   25.984 2 )
+Moving Pin [iomem_rdata[9]] to LEGAL location ( 190.640   23.968 2 )
+Moving Pin [iomem_rdata[8]] to LEGAL location ( 190.640   21.952 2 )
+Moving Pin [iomem_rdata[7]] to LEGAL location ( 190.640   19.936 2 )
+Moving Pin [iomem_rdata[6]] to LEGAL location ( 190.640   17.920 2 )
+Moving Pin [iomem_rdata[5]] to LEGAL location ( 190.640   15.832 4 )
+Moving Pin [iomem_rdata[4]] to LEGAL location ( 190.640   13.912 4 )
+Moving Pin [iomem_rdata[3]] to LEGAL location ( 190.640   11.800 2 )
+Moving Pin [iomem_rdata[2]] to LEGAL location ( 190.640    9.784 2 )
+Moving Pin [iomem_rdata[1]] to LEGAL location ( 190.640    7.768 2 )
+Moving Pin [iomem_rdata[0]] to LEGAL location ( 190.640    5.752 2 )
+Moving Pin [irq_5] to LEGAL location (   0.000   93.208 4 )
+Moving Pin [irq_6] to LEGAL location (   0.000   95.248 2 )
+Moving Pin [irq_7] to LEGAL location (   0.000   97.240 4 )
+Moving Pin [ser_tx] to LEGAL location ( 190.640    3.736 2 )
+Moving Pin [ser_rx] to LEGAL location (   0.000   91.216 2 )
+Moving Pin [flash_csb] to LEGAL location ( 190.640    1.720 2 )
+Moving Pin [flash_io0_di] to LEGAL location (   0.000   99.280 2 )
+Moving Pin [flash_io1_di] to LEGAL location (   0.000  101.260 2 )
+Moving Pin [flash_io2_di] to LEGAL location (   0.000  103.240 2 )
+Moving Pin [flash_io3_di] to LEGAL location (   0.000  105.304 4 )
+Summary report for top level: [picosoc] 
+	Total Pads                         : 0
+	Total Pins                         : 123
+	Legally Assigned Pins              : 105
+	Illegally Assigned Pins            : 0
+	Unplaced Pins                      : 18
+	Constant/Spl Net Pins              : 0
+	Internal Pins                      : 0
+	Legally Assigned Feedthrough Pins  : 0
+	Illegally Assigned Feedthrough Pins: 0
+End of Summary report
+105 pin(s) of the Partition picosoc were legalized.
+End pin legalization for the partition [picosoc].
+
+#% End legalizePin (date=09/26 21:32:27, total cpu=0:00:00.1, real=0:00:00.0, peak res=2259.5M, current mem=2259.5M)
+<CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Pad -stacked_via_bottom_layer M1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+The ring targets are set to core/block ring wires.
+addRing command will consider rows while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will ignore shorts while creating rings.
+<CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top M7 bottom M7 left M6 right M6} -width 2.176 -spacing 0.384 -offset 0.384 -center 0 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+#% Begin addRing (date=09/26 21:32:27, mem=2259.6M)
+
+viaInitial starts at Fri Sep 26 21:32:27 2025
+viaInitial ends at Fri Sep 26 21:32:27 2025
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Ring generation is complete.
+vias are now being generated.
+addRing created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M6   |        4       |       NA       |
+|   V6   |        8       |        0       |
+|   M7   |        4       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addRing (date=09/26 21:32:27, total cpu=0:00:00.1, real=0:00:00.0, peak res=2263.1M, current mem=2263.1M)
+<CMD> addStripe -skip_via_on_wire_shape blockring -direction horizontal -set_to_set_distance 2.16 -skip_via_on_pin Standardcell -stacked_via_top_layer M1 -layer M2 -width 0.072 -nets VDD -stacked_via_bottom_layer M1 -start_from bottom -snap_wire_center_to_grid None -start_offset -0.044 -stop_offset -0.044
+#% Begin addStripe (date=09/26 21:32:27, mem=2263.1M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M2 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2736.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+The core ring for VDD is incomplete. The core ring will not be used as a boundary for stripes. In this situation, the power planner will generate stripes only within the core area.
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Stripe generation is complete.
+addStripe created 83 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M2   |       83       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:32:28, total cpu=0:00:00.1, real=0:00:00.0, peak res=2264.3M, current mem=2264.3M)
+<CMD> addStripe -skip_via_on_wire_shape blockring -direction horizontal -set_to_set_distance 2.16 -skip_via_on_pin Standardcell -stacked_via_top_layer M1 -layer M2 -width 0.072 -nets VSS -stacked_via_bottom_layer M1 -start_from bottom -snap_wire_center_to_grid None -start_offset 1.036 -stop_offset -0.044
+#% Begin addStripe (date=09/26 21:32:28, mem=2264.3M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M2 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2736.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+The core ring for VSS is incomplete. The core ring will not be used as a boundary for stripes. In this situation, the power planner will generate stripes only within the core area.
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Stripe generation is complete.
+addStripe created 83 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M2   |       83       |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:32:28, total cpu=0:00:00.1, real=0:00:00.0, peak res=2264.3M, current mem=2264.3M)
+<CMD> addStripe -skip_via_on_wire_shape Noshape -set_to_set_distance 12.960 -skip_via_on_pin Standardcell -stacked_via_top_layer Pad -spacing 0.360 -xleft_offset 0.360 -layer M3 -width 0.936 -nets {VDD VSS} -stacked_via_bottom_layer M2 -start_from left
+#% Begin addStripe (date=09/26 21:32:28, mem=2264.3M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-xleft_offset" is obsolete and has been replaced by "-start_offset". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "-start_offset"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M3 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2736.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+*** Stripes and vias are being generated (current mem: 2736.629)***
+Start to generate stripes.
+Stripe generate is completed (cpu time: 0:00:00.0, peak mem: 2736.629M)
+Start to generate vias.
+    Completing 10% (cpu time: 0:00:00.1, peak mem: 2736.629M)
+    Completing 20% (cpu time: 0:00:00.1, peak mem: 2736.629M)
+    Completing 30% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 40% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 50% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 60% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 70% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 80% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 90% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 100% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+  stripes and vias are completed(total cpu time: 0:00:00.1, peak mem: 2736.629M)
+Stripe generation is complete.
+addStripe created 28 wires.
+ViaGen created 2548 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V2   |      2324      |        0       |
+|   M3   |       28       |       NA       |
+|   V3   |       56       |        0       |
+|   V4   |       56       |        0       |
+|   V5   |       56       |        0       |
+|   V6   |       56       |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:32:28, total cpu=0:00:00.3, real=0:00:00.0, peak res=2264.6M, current mem=2264.6M)
+<CMD> addStripe -skip_via_on_wire_shape Noshape -direction horizontal -set_to_set_distance 21.6 -skip_via_on_pin Standardcell -stacked_via_top_layer M7 -spacing 0.864 -layer M4 -width 0.864 -nets {VDD VSS} -stacked_via_bottom_layer M3 -start_from bottom
+#% Begin addStripe (date=09/26 21:32:28, mem=2264.6M)
+**WARN: (IMPPP-4022):	Option "-stacked_via_top_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_top_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_top_layer layerName"..
+**WARN: (IMPPP-4022):	Option "-stacked_via_bottom_layer" is obsolete and has been replaced by "setAddStripeMode -stacked_via_bottom_layer". The obsolete option still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your script to use "setAddStripeMode -stacked_via_bottom_layer layerName"..
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+
+**WARN: (IMPPP-2030):	Layer M4 allows on grid right way wires only. Snap wire center to routing grid automatically.
+Initialize fgc environment(mem: 2736.6M) ...  done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2736.6M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  -use_exact_spacing  1
+*** Stripes and vias are being generated (current mem: 2736.629)***
+Start to generate stripes.
+Stripe generate is completed (cpu time: 0:00:00.0, peak mem: 2736.629M)
+Start to generate vias.
+    Completing 10% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 20% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 30% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 40% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 50% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 60% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 70% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 80% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 90% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+    Completing 100% (cpu time: 0:00:00.0, peak mem: 2736.629M)
+  stripes and vias are completed(total cpu time: 0:00:00.0, peak mem: 2736.629M)
+Stripe generation is complete.
+addStripe created 18 wires.
+ViaGen created 324 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V3   |       252      |        0       |
+|   M4   |       18       |       NA       |
+|   V4   |       36       |        0       |
+|   V5   |       36       |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End addStripe (date=09/26 21:32:28, total cpu=0:00:00.1, real=0:00:00.0, peak res=2264.6M, current mem=2264.6M)
+<CMD> setSrouteMode -reset
+<CMD> setSrouteMode -viaConnectToShape { noshape }
+<CMD> sroute -connect { corePin } -layerChangeRange { M1(1) M7(1) } -blockPinTarget { nearestTarget } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -deleteExistingRoutes -allowJogging 0 -crossoverViaLayerRange { M1(1) Pad(10) } -nets { VDD VSS } -allowLayerChange 0 -targetViaLayerRange { M1(1) Pad(10) }
+#% Begin sroute (date=09/26 21:32:28, mem=2264.8M)
+**WARN: (IMPSR-4058):	Sroute option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+**WARN: (IMPSR-4058):	Sroute option: floatingStripeTarget should be used in conjunction with option: -connect floatingStripe. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+*** Begin SPECIAL ROUTE on Fri Sep 26 21:32:28 2025 ***
+SPECIAL ROUTE ran on directory: /home/kevinlevin/Projects/RISC-V/reports_simulations
+SPECIAL ROUTE ran on machine: raindrop (Linux 5.14.0-570.44.1.el9_6.x86_64 x86_64 3.20Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 10
+srouteFloatingStripeTarget set to "blockring padring ring stripe ringpin blockpin followpin"
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteNoLayerChangeRoute set to true
+srouteNoViaOnWireShape set to "padring ring stripe blockring blockpin coverpin blockwire corewire followpin iowire"
+sroutePadPinAllPorts set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteStraightConnections set to "straightWithDrcClean"
+srouteTopLayerLimit set to 7
+srouteTopTargetLayerLimit set to 10
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 317.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+**WARN: (IMPSR-4302):	Cap-table/qrcTechFile is found in the design, so the same information from the technology file will be ignored.
+Read in 21 layers, 10 routing layers, 1 overlap layer
+Read in 1 nondefault rule, 0 used
+Read in 424 macros, 94 used
+Read in 2569 components
+  2569 core components: 94 unplaced, 0 placed, 2475 fixed
+Read in 105 physical pins
+  105 physical pins: 0 unplaced, 105 placed, 0 fixed
+Read in 18 logical pins
+Read in 123 nets
+Read in 2 special nets, 2 routed
+Read in 5243 terminals
+2 nets selected.
+
+Begin power routing ...
+**WARN: (IMPSR-554):	The specified top target layer is beyond top routing layer. Set top target layer to 7.
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of Core ports routed: 0  open: 332
+  Number of Followpin connections: 166
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 317.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 105 io pins ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+sroute created 166 wires.
+ViaGen created 0 via, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   M1   |       166      |       NA       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End sroute (date=09/26 21:32:28, total cpu=0:00:00.2, real=0:00:00.0, peak res=2274.9M, current mem=2274.9M)
+<CMD> editPowerVia -add_vias 1 -orthogonal_only 0
+#% Begin editPowerVia (date=09/26 21:32:28, mem=2274.9M)
+setAddStripeMode -use_exact_spacing true is set by default for this design under 20nm node. 
+Setting -use_cce to 1. ViaGen will call CCE to colorize via and may re-colorize surrounding vias to resolve color conflict within the local range.
+Setting -optimize_cross_via to 1. ViaGen will try to generate vias with the minimum enclosure.
+setViaGenMode -optimize_cross_via true is set by default for this design of 12nm node or under. 
+Setting -disable_via_merging to 1. ViaGen disables via merging with the via created earlier.
+setViaGenMode -disable_via_merging true is set by default for this design of 12nm node or under. 
+Setting -keep_existing_via to 1. ViaGen will keep the existing vias.
+setViaGenMode -keep_existing_via 1 is set by default for this design of 12nm node or under. 
+ViaGen engine uses clone via flow to insert special vias. Open fgc and cce engine automatically.
+
+Multi-CPU acceleration using 8 CPU(s).
+Multi Thread begin for M1 horizontal
+Clone Via Engine is enabled.
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 49.42).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 49.42).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 92.62).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 92.62).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 135.82).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 135.82).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 179.02).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M1 & M4 at (95.32, 179.02).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 100% finished
+Multi Thread begin for M2 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 49.42).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 49.42).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 92.62).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 92.62).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 135.82).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 135.82).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+**WARN: (IMPPP-610):	The power planner failed to find a matching VIARULE, so no via was created between layer: M3 & M4, size: 178.20 x 0.86 at (95.32, 179.02).
+Type 'man IMPPP-610' for more detail.
+**WARN: (IMPPP-528):	ViaGen failed to add via between layer M2 & M4 at (95.32, 179.02).
+Type 'man IMPPP-528' for more detail.
+Viagen work status, 100% finished
+Multi Thread begin for M3 vertical
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 95% finished
+Viagen work status, 100% finished
+Multi Thread begin for M4 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 25% finished
+Viagen work status, 30% finished
+Viagen work status, 35% finished
+Viagen work status, 40% finished
+Viagen work status, 45% finished
+Viagen work status, 50% finished
+Viagen work status, 55% finished
+Viagen work status, 60% finished
+Viagen work status, 65% finished
+Viagen work status, 70% finished
+Viagen work status, 75% finished
+Viagen work status, 80% finished
+Viagen work status, 85% finished
+Viagen work status, 90% finished
+Viagen work status, 100% finished
+Multi Thread begin for M6 vertical
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 100% finished
+Multi Thread begin for M7 horizontal
+Viagen work status, 5% finished
+Viagen work status, 10% finished
+Viagen work status, 15% finished
+Viagen work status, 20% finished
+Viagen work status, 100% finished
+ViaGen created 166 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   V1   |       166      |        0       |
++--------+----------------+----------------+
+setAddStripeMode -use_exact_spacing is reset to default value: false.
+setViaGenMode -disable_via_merging is reset to default value: false.
+setViaGenMode -keep_existing_via is reset to default value: 0.
+setViaGenMode -optimize_cross_via is reset to default value: false.
+#% End editPowerVia (date=09/26 21:32:29, total cpu=0:00:00.3, real=0:00:01.0, peak res=2274.9M, current mem=2273.5M)
+<CMD> verify_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 2724.6) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+ VERIFY_DRC: checking all layers except Pad to Pad ...
+  VERIFY DRC ...... Using new threading
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Thread : 5 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Thread : 0 finished.
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Thread : 6 finished.
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY_DRC: checking layers from Pad to Pad ...
+**WARN: (IMPVFG-1198):	The number of CPUs requested 8 is larger than that verify_drc used 1. In Multithreading mode, the number of CPUs verify_drc used is not larger than the number of subareas.
+ Use 'setMultiCpuUsage -localCpu' to specify the less cup number if the verify area is not large.
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU TIME: 0:00:00.6  ELAPSED TIME: 0:00:00.0  MEM: 268.1M) ***
+
+<CMD> setOptMode -holdTargetSlack 0.020
+<CMD> setOptMode -setupTargetSlack 0.020
+<CMD> colorizePowerMesh
+#% Begin colorizePowerMesh (date=09/26 21:32:29, mem=2280.3M)
+colorize geometry ... Extracting standard cell pins and blockage ...... 
+**WARN: (IMPTR-2106):	There is no track defined on layer M1. This can be due to out of range track value and the need to use 64bit version or a problem with the track in that layer. Check the track input for layer M1. You may need to run 'generateTracks' command before proceeding.
+Pin and blockage extraction finished
+done
+clear drc markers and check special mask spacing by verify_drc ... 
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Thread : 5 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Thread : 6 finished.
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY DRC ...... Thread : 0 finished.
+
+  Verification Complete : 76 Viols.
+
+ Violation Summary By Layer and Type:
+
+	         ColChg   Totals
+	M6           40       40
+	M7           36       36
+	Totals       76       76
+
+ *** End Verify DRC (CPU TIME: 0:00:00.0  ELAPSED TIME: 0:00:00.0  MEM: 0.0M) ***
+
+Un-suppress "**WARN ..." messages.
+#% End colorizePowerMesh (date=09/26 21:32:29, total cpu=0:00:00.2, real=0:00:00.0, peak res=2280.3M, current mem=2278.8M)
+<CMD> place_opt_design
+#% Begin place_opt_design (date=09/26 21:32:29, mem=2278.8M)
+**INFO: User settings:
+setDesignMode -bottomRoutingLayer    2
+setDesignMode -node                  N7
+setDesignMode -process               7
+setDesignMode -topRoutingLayer       7
+setExtractRCMode -coupling_c_th      0.1
+setExtractRCMode -relative_c_th      1
+setExtractRCMode -total_c_th         0
+setDelayCalMode -engine              aae
+setOptMode -opt_hold_target_slack    0.02
+setOptMode -opt_setup_target_slack   0.02
+setPlaceMode -place_detail_dpt_flow  true
+
+*** place_opt_design #1 [begin] () : totSession cpu/real = 0:00:52.1/0:00:31.3 (1.7), mem = 2992.8M
+No user sequential activity specified, applying default sequential activity of "0.2" for Dynamic Power reporting.
+'set_default_switching_activity' finished successfully.
+*** Starting GigaPlace ***
+-earlyGlobalBlockTracks {}                # string, default="", private
+-earlyGlobalCapacityScreen {}             # string, default="", private
+There is no track adjustment
+Starting place_opt_design V2 flow
+*** GlobalPlace #1 [begin] (place_opt_design #1) : totSession cpu/real = 0:00:52.4/0:00:31.6 (1.7), mem = 3072.4M
+Current (total cpu=0:00:52.5, real=0:00:33.0, peak res=2599.7M, current mem=2598.6M)
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_output_delay                                  | 0              | 2              
+set_input_delay                                   | 0              | 2              
+set_false_path                                    | 1              | 1              
+create_clock                                      | 1              | 0              
+get_ports                                         | 7              | 0              
+current_design                                    | 0              | 1              
+------------------------------------------------------------------------------------
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2611.2M, current mem=2611.2M)
+Current (total cpu=0:00:52.6, real=0:00:33.0, peak res=2611.2M, current mem=2611.2M)
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 6 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:03.6) ***
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Deleted 2475 physical insts (cell - / prefix -).
+Did not delete 2475 physical insts as they were marked preplaced.
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+No user-set net weight.
+Net fanout histogram:
+2		: 19729 (57.1%) nets
+3		: 10184 (29.5%) nets
+4     -	14	: 3966 (11.5%) nets
+15    -	39	: 621 (1.8%) nets
+40    -	79	: 36 (0.1%) nets
+80    -	159	: 3 (0.0%) nets
+160   -	319	: 35 (0.1%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 1 (0.0%) nets
+Scan chains were not defined.
+#std cell=36997 (2475 fixed + 34522 movable) #buf cell=0 #inv cell=10312 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=34575 #term=133055 #term/net=3.85, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=121
+stdCell: 36997 single + 0 double + 0 multi
+Total standard cell length = 81.7517 (mm), area = 0.0883 (mm^2)
+Average module density = 2.848.
+Density for the design = 2.848.
+       = stdcell_area 373530 sites (87137 um^2) / alloc_area 131175 sites (30601 um^2).
+Pin Density = 0.9774.
+            = total # of pins 133055 / total area 136125.
+**ERROR: (IMPSP-190):	Design has util 284.8% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+**placeDesign ... cpu = 0: 0: 4, real = 0: 0: 1, mem = 3031.6M **
+*** GlobalPlace #1 [finish] (place_opt_design #1) : cpu/real = 0:00:04.3/0:00:01.9 (2.2), totSession cpu/real = 0:00:56.7/0:00:33.5 (1.7), mem = 3031.6M
+Enable CTE adjustment.
+Enable Layer aware incrSKP.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2666.8M, totSessionCpu=0:00:57 **
+**ERROR: Design must be placed before running "optDesign"
+**ERROR: Design must be placed before running "optDesign"
+**place_opt_design ... cpu = 0:00:04, real = 0:00:02, mem = 3031.6M **
+*** Finished GigaPlace ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPSP-190            1  Design has util %.1f%% > 100%%, placer c...
+*** Message Summary: 0 warning(s), 1 error(s)
+
+*** place_opt_design #1 [finish] () : cpu/real = 0:00:04.6/0:00:02.2 (2.1), totSession cpu/real = 0:00:56.7/0:00:33.6 (1.7), mem = 3031.6M
+#% End place_opt_design (date=09/26 21:32:31, total cpu=0:00:04.6, real=0:00:02.0, peak res=2756.2M, current mem=2666.9M)
+**ERROR: (IMPSYT-6692):	Invalid return code while executing '../scripts/innovus.tcl' was returned and script processing was stopped. Review the following error in '../scripts/innovus.tcl' then restart.
+**ERROR: (IMPSYT-6693):	Error message: ../scripts/innovus.tcl: 1.
+<CMD> win
+<CMD> zoomBox -310.62375 -130.39275 1480.97350 744.01250
+<CMD> zoomBox -483.18925 -203.29025 1624.57225 825.42175
+<CMD> zoomBox -175.93400 -69.32925 619.00775 318.64925
+<CMD> zoomBox -134.72000 -50.12025 540.98050 279.66150
+<CMD> zoomBox -44.94000 -8.29975 370.02450 194.22750
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> setDrawView ameba
+<CMD> setDrawView ameba
+<CMD> setDrawView place
+<CMD> setDrawView fplan
+<CMD> setDrawView fplan
+<CMD> setDrawView place
+<CMD> zoomBox -108.21700 -28.10950 379.97700 210.15800
+<CMD> zoomBox -270.24025 -78.75200 405.46100 251.03000
+<CMD> setLayerPreference node_cell -isVisible 1
+<CMD> setLayerPreference node_blockage -isVisible 1
+<CMD> setLayerPreference node_row -isVisible 1
+<CMD> setLayerPreference node_floorplan -isVisible 1
+<CMD> setLayerPreference node_partition -isVisible 0
+<CMD> setLayerPreference node_partition -isVisible 1
+<CMD> setLayerPreference node_floorplan -isVisible 0
+<CMD> setLayerPreference node_floorplan -isVisible 1
+<CMD> setLayerPreference node_power -isVisible 1
+<CMD> zoomBox -202.37675 -51.50975 371.96925 228.80500
+<CMD> zoomBox -144.69300 -28.35400 343.50150 209.91375
+<CMD> zoomBox 12.26425 40.86750 228.87900 146.58825
+<CMD> zoomBox 31.04275 49.14925 215.16550 139.01200
+<CMD> zoomBox 140.76750 79.83925 199.79325 108.64725
+<CMD> gui_select -rect {193.53950 97.72900 189.87450 91.98775}
+<CMD> zoomBox 97.86875 62.64750 230.89875 127.57400
+<CMD> zoomBox -2.29000 21.36725 297.52625 167.69525
+<CMD> zoomBox -228.02325 -71.66850 447.68850 258.11875
+<CMD> zoomBox -194.70725 -47.37475 379.64775 232.94450
+<CMD> zoomBox -166.38900 -26.72500 321.81325 211.54650
+<CMD> deselectAll
+<CMD> gui_select -rect {-41.95350 140.53150 0.86750 58.70500}
+<CMD> deselectAll
+<CMD> setDrawView ameba
+<CMD> setDrawView fplan
+<CMD> setDrawView place
+<CMD> setDrawView place
+<CMD> ui_view_box
+<CMD> ui_view_box
+<CMD> dbquery -area {-166.389 -26.725 321.81325 211.5465} -objType inst
+<CMD> dbquery -area {-166.389 -26.725 321.81325 211.5465} -objType regular
+<CMD> dbquery -area {-166.389 -26.725 321.81325 211.5465} -objType special
+<CMD> dbquery -area {-166.389 -26.725 321.81325 211.5465} -objType bump
+Innovus terminated by internal (SEGV) error/signal.
+Crashing Thread ID: 0
+------------------------------------------------------------
+*** Stack trace:
+*** Stack trace:
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus[0x2382c1f5]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(syStackTrace+0xb8)[0x2382c73b]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus[0xe53c3bb]
+/lib64/libc.so.6(+0x3ebef)[0x7fc02783ebef]
+/lib64/libLLVM.so.19.1(_ZN4llvm16SelectionDAGISelC2ERNS_13TargetMachineENS_15CodeGenOptLevelE+0x196)[0x7fbfef7b9356]
+/lib64/libLLVM.so.19.1(+0x2efd777)[0x7fbff12fd777]
+/lib64/libLLVM.so.19.1(+0x312f536)[0x7fbff152f536]
+/lib64/libLLVM.so.19.1(_ZN4llvm16TargetPassConfig17addCoreISelPassesEv+0x90)[0x7fbfef4a5350]
+/lib64/libLLVM.so.19.1(_ZN4llvm16TargetPassConfig13addISelPassesEv+0x11d)[0x7fbfef4a57cd]
+/lib64/libLLVM.so.19.1(_ZN4llvm17LLVMTargetMachine17addPassesToEmitMCERNS_6legacy15PassManagerBaseERPNS_9MCContextERNS_17raw_pwrite_streamEb+0x81)[0x7fbfef18e001]
+/lib64/libLLVM.so.19.1(_ZN4llvm5MCJIT10emitObjectEPNS_6ModuleE+0x18e)[0x7fbff10aaf4e]
+/lib64/libLLVM.so.19.1(_ZN4llvm5MCJIT21generateCodeForModuleEPNS_6ModuleE+0xd8)[0x7fbff10ab328]
+/lib64/libLLVM.so.19.1(_ZN4llvm5MCJIT14finalizeObjectEv+0x13c)[0x7fbff10ac13c]
+/lib64/libLLVM.so.19.1(LLVMGetPointerToGlobal+0x13)[0x7fbff100cf53]
+/lib64/libgallium-24.2.8.so(+0x148fd56)[0x7fbff688fd56]
+/lib64/libgallium-24.2.8.so(+0x77452c)[0x7fbff5b7452c]
+/lib64/libgallium-24.2.8.so(+0x7767d7)[0x7fbff5b767d7]
+/lib64/libgallium-24.2.8.so(+0x750dc7)[0x7fbff5b50dc7]
+/lib64/libgallium-24.2.8.so(+0xa855b7)[0x7fbff5e855b7]
+/lib64/libgallium-24.2.8.so(+0xa85aa8)[0x7fbff5e85aa8]
+/lib64/libgallium-24.2.8.so(+0xa94066)[0x7fbff5e94066]
+/lib64/libgallium-24.2.8.so(+0xaa64da)[0x7fbff5ea64da]
+/lib64/libgallium-24.2.8.so(+0xaa775e)[0x7fbff5ea775e]
+/lib64/libgallium-24.2.8.so(+0x763099)[0x7fbff5b63099]
+/lib64/libgallium-24.2.8.so(+0x1aa193)[0x7fbff55aa193]
+/lib64/libgallium-24.2.8.so(+0x38769d)[0x7fbff578769d]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN2UI2GL11FontManager7prepareEv+0x1a7)[0x210ff0b7]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN2UI2GL9OpenGLWin12initializeGLEv+0x5b8)[0x210e2f18]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5OpenGL.so.5(_ZN9QGLWidget6glInitEv+0x64)[0x7fc039dca774]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5OpenGL.so.5(_ZN9QGLWidget11resizeEventEP12QResizeEvent+0x50)[0x7fc039dcdd90]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN7QWidget5eventEP6QEvent+0xa46)[0x7fc036dcd296]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+0x7e)[0x7fc036d8cbee]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN12QApplication6notifyEP7QObjectP6QEvent+0x187)[0x7fc036d953c7]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+0x119)[0x7fc0376d61f9]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate30sendPendingMoveAndResizeEventsEbb+0x125)[0x7fc036dc5245]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate11show_helperEv+0x22)[0x7fc036dc95e2]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate12showChildrenEb+0x148)[0x7fc036dc9598]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate11show_helperEv+0x3e)[0x7fc036dc95fe]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate10setVisibleEb+0x1b2)[0x7fc036dcc572]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate12showChildrenEb+0x128)[0x7fc036dc9578]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate11show_helperEv+0x3e)[0x7fc036dc95fe]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate12showChildrenEb+0x148)[0x7fc036dc9598]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate11show_helperEv+0x3e)[0x7fc036dc95fe]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate10setVisibleEb+0x1b2)[0x7fc036dcc572]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate12showChildrenEb+0x128)[0x7fc036dc9578]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate11show_helperEv+0x3e)[0x7fc036dc95fe]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN14QWidgetPrivate10setVisibleEb+0x1b2)[0x7fc036dcc572]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN16qtfsDndTabWidget8fAddPageE7QStringP7QWidgetb+0x10e)[0x219b187e]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN10qtfsDndWin18fCreateFloatingTabE7QStringP7QWidgetb+0x573)[0x219b3143]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN10qtfsDndWin8fAddPageE7QStringS0_P7QWidgetN16qtfsDndTabWidget4TypeEbP5QMenu+0x5f)[0x219b434f]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus[0x21a23e0f]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN10tcmBaseCmd7executeEP10Tcl_InterpiPPc+0x1a9)[0x2712d469]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN6tcmMgr9cmdParserEPvP10Tcl_InterpiPPc+0x548)[0x27118e68]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(TclInvokeStringCommand+0x7a)[0x363042da]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(TclNRRunCallbacks+0x71)[0x36308dd1]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus[0x3630affe]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(Tcl_CDNSEvalEx+0x12)[0x3630bb52]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(Tcl_Eval+0x15)[0x3630bb85]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_Z10qtfTclEvalPcbb+0xf2)[0x21915272]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN8qtfsItem10fUpdateVarEv+0x229)[0x218b4969]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(+0x30ab44)[0x7fc03770ab44]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN15QAbstractButton7clickedEb+0x31)[0x7fc036e7d731]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x27d919)[0x7fc036e7d919]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x27ecae)[0x7fc036e7ecae]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN15QAbstractButton17mouseReleaseEventEP11QMouseEvent+0xbf)[0x7fc036e7ee4f]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN11QToolButton17mouseReleaseEventEP11QMouseEvent+0x9)[0x7fc036f66f99]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_ZN14qtfsToolButton17mouseReleaseEventEP11QMouseEvent+0xf)[0x219235bf]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN7QWidget5eventEP6QEvent+0x255)[0x7fc036dccaa5]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN11QToolButton5eventEP6QEvent+0x23)[0x7fc036f67033]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+0x7e)[0x7fc036d8cbee]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN12QApplication6notifyEP7QObjectP6QEvent+0x367)[0x7fc036d955a7]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+0x119)[0x7fc0376d61f9]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate14sendMouseEventEP7QWidgetP11QMouseEventS1_S1_PS1_R8QPointerIS0_Ebb+0x19d)[0x7fc036d9495d]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x1e6ba6)[0x7fc036de6ba6]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x1e9d6b)[0x7fc036de9d6b]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+0x7e)[0x7fc036d8cbee]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN12QApplication6notifyEP7QObjectP6QEvent+0x187)[0x7fc036d953c7]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+0x119)[0x7fc0376d61f9]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QGuiApplicationPrivate17processMouseEventEPN29QWindowSystemInterfacePrivate10MouseEventE+0x63f)[0x7fc037b4bedf]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QGuiApplicationPrivate24processWindowSystemEventEPN29QWindowSystemInterfacePrivate17WindowSystemEventE+0x228)[0x7fc037b4d4e8]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QWindowSystemInterface22sendWindowSystemEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0xab)[0x7fc037b26e1b]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so(_ZN17TqEventDispatcher11processBaseE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x22)[0x7fc03bf2e472]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so(_ZN17TqEventDispatcher13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x3d)[0x7fc03bf2e4bd]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(Tcl_DoOneEvent+0xe0)[0x363cde70]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so(_ZN17TqEventDispatcher13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x8e)[0x7fc03bf2e50e]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN10QEventLoop4execE6QFlagsINS_17ProcessEventsFlagEE+0x11a)[0x7fc0376d4f5a]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication4execEv+0x7b)[0x7fc0376dc9ab]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so(_ZN13TqApplication4execEv+0x169)[0x7fc03bf2de49]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(_Z12edi_app_initP10Tcl_Interp+0x2eb)[0xe62196b]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(Tcl_MainEx+0x1bb)[0x363c860b]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus(main+0x823)[0x78fc383]
+/lib64/libc.so.6(+0x295cf)[0x7fc0278295cf]
+/lib64/libc.so.6(__libc_start_main+0x7f)[0x7fc02782967f]
+/home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/innovus[0xe538da0]
+========================================
+               pstack
+========================================
+Thread 46 (Thread 0x7fbf6475c640 (LWP 19970) "innovus:disk$0"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff552629b in util_queue_thread_func () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 45 (Thread 0x7fbf64f5d640 (LWP 19969) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 44 (Thread 0x7fbf7596a640 (LWP 19968) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 43 (Thread 0x7fbf7616b640 (LWP 19967) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 42 (Thread 0x7fbf7696c640 (LWP 19966) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 41 (Thread 0x7fbf7716d640 (LWP 19965) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 40 (Thread 0x7fbf7796e640 (LWP 19964) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 39 (Thread 0x7fbf7816f640 (LWP 19963) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 38 (Thread 0x7fbf78970640 (LWP 19962) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b39c43 in lp_cs_tpool_worker () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 37 (Thread 0x7fbf79171640 (LWP 19961) "llvmpipe-7"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 36 (Thread 0x7fbf79972640 (LWP 19960) "llvmpipe-6"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 35 (Thread 0x7fbfab76b640 (LWP 19959) "llvmpipe-5"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 34 (Thread 0x7fbfac96d640 (LWP 19958) "llvmpipe-4"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 33 (Thread 0x7fbfaaf6a640 (LWP 19957) "llvmpipe-3"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 32 (Thread 0x7fbf7cb77640 (LWP 19956) "llvmpipe-2"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 31 (Thread 0x7fbf7a974640 (LWP 19955) "llvmpipe-1"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 30 (Thread 0x7fbf7a173640 (LWP 19954) "llvmpipe-0"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fbff5b522fb in thread_function () from /lib64/libgallium-24.2.8.so
+#3  0x00007fbff5538d3b in impl_thrd_routine.lto_priv () from /lib64/libgallium-24.2.8.so
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 29 (Thread 0x7fbfad36c640 (LWP 19823) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000001e5bae2b in PDCT_Cond::wait(PDCT_Mutex*) ()
+#3  0x000000001e5d59d3 in PDCT_ThreadX::rest_in_peace() ()
+#4  0x000000001e5d5e7d in PDCT_ThreadX::launcher(void*) ()
+#5  0x000000002386fbe4 in create_head(void*) ()
+#6  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#7  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 28 (Thread 0x7fbf7db78640 (LWP 19727) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 27 (Thread 0x7fbf7eb79640 (LWP 19726) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 26 (Thread 0x7fbf8247d640 (LWP 19725) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 25 (Thread 0x7fbf8347e640 (LWP 19724) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 24 (Thread 0x7fbf84550640 (LWP 19723) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 23 (Thread 0x7fbf85551640 (LWP 19722) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 22 (Thread 0x7fbf8147c640 (LWP 19721) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 21 (Thread 0x7fbf8047b640 (LWP 19720) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x0000000010a33677 in syThreadPoolNS::syThreadPool<void>::threadLoopFunc(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 20 (Thread 0x7fbf87ece640 (LWP 19671) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 19 (Thread 0x7fbf886cf640 (LWP 19670) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 18 (Thread 0x7fbf88ed0640 (LWP 19669) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 17 (Thread 0x7fbf896d1640 (LWP 19668) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 16 (Thread 0x7fbf92ad5640 (LWP 19667) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 15 (Thread 0x7fbf922d4640 (LWP 19666) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 14 (Thread 0x7fbf91ad3640 (LWP 19665) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 13 (Thread 0x7fbf912d2640 (LWP 19664) "innovus"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x000000002416af69 in TAThreadCondition::wait(TAThreadMutex&) ()
+#3  0x00000000262fc87f in TAThreadJobPool::oneWorkerDone(int) ()
+#4  0x00000000262fcb49 in TAThreadWorker::loop() ()
+#5  0x00000000262fcb81 in TAThread::run(TAThreadWorker*) ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 12 (Thread 0x7fbfbeffd640 (LWP 19247) "QFileInfoGather"):
+#0  0x00007fc02788722a in __futex_abstimed_wait_common () from /lib64/libc.so.6
+#1  0x00007fc027889782 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libc.so.6
+#2  0x00007fc0374f0b43 in QWaitCondition::wait(QMutex*, QDeadlineTimer) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#3  0x00007fc036faae22 in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#4  0x00007fc0374eaf6f in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#5  0x000000002386fbe4 in create_head(void*) ()
+#6  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#7  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 11 (Thread 0x7fbfc1d29640 (LWP 19242) "innovus"):
+#0  0x00007fc0278d4655 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+#1  0x00007fc0278d9247 in nanosleep () from /lib64/libc.so.6
+#2  0x0000000026d02e8d in 4kdZJ8CIAPCIAFzA ()
+#3  0x0000000026d03664 in vhqRKzXzWATYUuls ()
+#4  0x0000000026cdd0b6 in GwHcs9DNNMx8JrqW ()
+#5  0x0000000026d02d2f in GLtK7JSmgsxXlEUM ()
+#6  0x000000002386fbe4 in create_head(void*) ()
+#7  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#8  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 10 (Thread 0x7fbfcfb69640 (LWP 19233) "innovus"):
+#0  0x00007fc0278d4655 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+#1  0x00007fc0278d9247 in nanosleep () from /lib64/libc.so.6
+#2  0x00007fc0278d917e in sleep () from /lib64/libc.so.6
+#3  0x000000000e549192 in (anonymous namespace)::mmapCountThreadLoop(void*) ()
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 9 (Thread 0x7fbffde9b640 (LWP 19231) "innovus"):
+#0  0x00007fc02783f8da in sigtimedwait () from /lib64/libc.so.6
+#1  0x00007fc02783ef7c in sigwait () from /lib64/libc.so.6
+#2  0x000000000e539be0 in ctrlCHandle(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 8 (Thread 0x7fbffeaed640 (LWP 19230) "innovus"):
+#0  0x00007fc02790482d in select () from /lib64/libc.so.6
+#1  0x000000003640d4d8 in NotifierThreadProc ()
+#2  0x000000002386fbe4 in create_head(void*) ()
+#3  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#4  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 7 (Thread 0x7fbfff3f1640 (LWP 19228) "QDBusConnection"):
+#0  0x00007fc02790210e in ppoll () from /lib64/libc.so.6
+#1  0x00007fc0377288a9 in qt_safe_poll(pollfd*, unsigned long, timespec const*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#2  0x00007fc037729d33 in QEventDispatcherUNIX::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#3  0x00007fc0376d4f5b in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#4  0x00007fc0374e9f1e in QThread::exec() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#5  0x00007fc025f7f2c7 in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5DBus.so.5
+#6  0x00007fc0374eaf6f in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#7  0x000000002386fbe4 in create_head(void*) ()
+#8  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#9  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 6 (Thread 0x7fbfffdf3640 (LWP 19227) "QXcbEventQueue"):
+#0  0x00007fc02790200f in poll () from /lib64/libc.so.6
+#1  0x00007fc039871f42 in _xcb_conn_wait.part.0 () from /lib64/libxcb.so.1
+#2  0x00007fc03987390c in xcb_wait_for_event () from /lib64/libxcb.so.1
+#3  0x00007fc0287033e0 in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/../../Qt/v5/64bit/lib/libcdsQt5XcbQpa.so.5
+#4  0x00007fc0374eaf6f in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#5  0x000000002386fbe4 in create_head(void*) ()
+#6  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#7  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 5 (Thread 0x7fc0006f5640 (LWP 19226) "innovus"):
+#0  0x00007fc0278d4655 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+#1  0x00007fc0278d9247 in nanosleep () from /lib64/libc.so.6
+#2  0x00007fc0278d917e in sleep () from /lib64/libc.so.6
+#3  0x000000002384bf69 in syiPeakMem(void*) ()
+#4  0x000000002386fbe4 in create_head(void*) ()
+#5  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#6  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 4 (Thread 0x7fc0020f8640 (LWP 19223) "innovus"):
+#0  0x00007fc0278d4655 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+#1  0x00007fc0278d9247 in nanosleep () from /lib64/libc.so.6
+#2  0x0000000010915a6d in rdaiLicRecheck(void*) ()
+#3  0x000000002386fbe4 in create_head(void*) ()
+#4  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#5  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 3 (Thread 0x7fc0033fa640 (LWP 19212) "innovus"):
+#0  0x00007fc02790482d in select () from /lib64/libc.so.6
+#1  0x0000000034a1f47b in ProcessInfo::sampleUsage(void*) ()
+#2  0x000000002386fbe4 in create_head(void*) ()
+#3  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#4  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 2 (Thread 0x7fc003bfb640 (LWP 19211) "innovus"):
+#0  0x00007fc02790fa0f in accept () from /lib64/libc.so.6
+#1  0x0000000034a27817 in ProcessInfo::handleConnection(void*) ()
+#2  0x000000002386fbe4 in create_head(void*) ()
+#3  0x00007fc02788a19a in start_thread () from /lib64/libc.so.6
+#4  0x00007fc02790f240 in clone3 () from /lib64/libc.so.6
+Thread 1 (Thread 0x7fc024f47700 (LWP 19188) "innovus"):
+#0  0x00007fc0278d8fff in wait4 () from /lib64/libc.so.6
+#1  0x00007fc02784b7e3 in do_system () from /lib64/libc.so.6
+#2  0x000000002382c321 in syStackTraceDump(_IO_FILE*, bool) ()
+#3  0x000000002382c73c in syStackTrace ()
+#4  0x000000000e53c3bc in rdaiErrorHandler1(int) ()
+#5  <signal handler called>
+#6  0x00007fbfef7b9356 in llvm::SelectionDAGISel::SelectionDAGISel(llvm::TargetMachine&, llvm::CodeGenOptLevel) () from /lib64/libLLVM.so.19.1
+#7  0x00007fbff12fd778 in llvm::createX86ISelDag(llvm::X86TargetMachine&, llvm::CodeGenOptLevel) () from /lib64/libLLVM.so.19.1
+#8  0x00007fbff152f537 in (anonymous namespace)::X86PassConfig::addInstSelector() () from /lib64/libLLVM.so.19.1
+#9  0x00007fbfef4a5351 in llvm::TargetPassConfig::addCoreISelPasses() () from /lib64/libLLVM.so.19.1
+#10 0x00007fbfef4a57ce in llvm::TargetPassConfig::addISelPasses() () from /lib64/libLLVM.so.19.1
+#11 0x00007fbfef18e002 in llvm::LLVMTargetMachine::addPassesToEmitMC(llvm::legacy::PassManagerBase&, llvm::MCContext*&, llvm::raw_pwrite_stream&, bool) () from /lib64/libLLVM.so.19.1
+#12 0x00007fbff10aaf4f in llvm::MCJIT::emitObject(llvm::Module*) () from /lib64/libLLVM.so.19.1
+#13 0x00007fbff10ab329 in llvm::MCJIT::generateCodeForModule(llvm::Module*) () from /lib64/libLLVM.so.19.1
+#14 0x00007fbff10ac13d in llvm::MCJIT::finalizeObject() () from /lib64/libLLVM.so.19.1
+#15 0x00007fbff100cf54 in LLVMGetPointerToGlobal () from /lib64/libLLVM.so.19.1
+#16 0x00007fbff688fd57 in gallivm_jit_function.constprop () from /lib64/libgallium-24.2.8.so
+#17 0x00007fbff5b7452d in llvmpipe_update_fs () from /lib64/libgallium-24.2.8.so
+#18 0x00007fbff5b767d8 in llvmpipe_update_derived () from /lib64/libgallium-24.2.8.so
+#19 0x00007fbff5b50dc8 in llvmpipe_draw_vbo () from /lib64/libgallium-24.2.8.so
+#20 0x00007fbff5e855b8 in blitter_draw () from /lib64/libgallium-24.2.8.so
+#21 0x00007fbff5e85aa9 in blitter_draw_tex () from /lib64/libgallium-24.2.8.so
+#22 0x00007fbff5e94067 in do_blits.lto_priv () from /lib64/libgallium-24.2.8.so
+#23 0x00007fbff5ea64db in util_blitter_blit_generic () from /lib64/libgallium-24.2.8.so
+#24 0x00007fbff5ea775f in util_blitter_blit () from /lib64/libgallium-24.2.8.so
+#25 0x00007fbff5b6309a in lp_blit.lto_priv () from /lib64/libgallium-24.2.8.so
+#26 0x00007fbff55aa194 in st_generate_mipmap () from /lib64/libgallium-24.2.8.so
+#27 0x00007fbff578769e in _mesa_GenerateMipmap () from /lib64/libgallium-24.2.8.so
+#28 0x00000000210ff0b8 in UI::GL::FontManager::prepare() ()
+#29 0x00000000210e2f19 in UI::GL::OpenGLWin::initializeGL() ()
+#30 0x00007fc039dca775 in QGLWidget::glInit() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5OpenGL.so.5
+#31 0x00007fc039dcdd91 in QGLWidget::resizeEvent(QResizeEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5OpenGL.so.5
+#32 0x00007fc036dcd297 in QWidget::event(QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#33 0x00007fc036d8cbef in QApplicationPrivate::notify_helper(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#34 0x00007fc036d953c8 in QApplication::notify(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#35 0x00007fc0376d61fa in QCoreApplication::notifyInternal2(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#36 0x00007fc036dc5246 in QWidgetPrivate::sendPendingMoveAndResizeEvents(bool, bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#37 0x00007fc036dc95e3 in QWidgetPrivate::show_helper() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#38 0x00007fc036dc9599 in QWidgetPrivate::showChildren(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#39 0x00007fc036dc95ff in QWidgetPrivate::show_helper() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#40 0x00007fc036dcc573 in QWidgetPrivate::setVisible(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#41 0x00007fc036dc9579 in QWidgetPrivate::showChildren(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#42 0x00007fc036dc95ff in QWidgetPrivate::show_helper() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#43 0x00007fc036dc9599 in QWidgetPrivate::showChildren(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#44 0x00007fc036dc95ff in QWidgetPrivate::show_helper() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#45 0x00007fc036dcc573 in QWidgetPrivate::setVisible(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#46 0x00007fc036dc9579 in QWidgetPrivate::showChildren(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#47 0x00007fc036dc95ff in QWidgetPrivate::show_helper() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#48 0x00007fc036dcc573 in QWidgetPrivate::setVisible(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#49 0x00000000219b187f in qtfsDndTabWidget::fAddPage(QString, QWidget*, bool) ()
+#50 0x00000000219b3144 in qtfsDndWin::fCreateFloatingTab(QString, QWidget*, bool) ()
+#51 0x00000000219b4350 in qtfsDndWin::fAddPage(QString, QString, QWidget*, qtfsDndTabWidget::Type, bool, QMenu*) ()
+#52 0x0000000021a23e10 in qtfiDndWinAddCmd(void*, Tcl_Interp*, int, char**) ()
+#53 0x000000002712d46a in tcmBaseCmd::execute(Tcl_Interp*, int, char**) ()
+#54 0x0000000027118e69 in tcmMgr::cmdParser(void*, Tcl_Interp*, int, char**) ()
+#55 0x00000000363042db in TclInvokeStringCommand ()
+#56 0x0000000036308dd2 in TclNRRunCallbacks ()
+#57 0x000000003630afff in TclEvalEx ()
+#58 0x000000003630bb53 in Tcl_CDNSEvalEx ()
+#59 0x000000003630bb86 in Tcl_Eval ()
+#60 0x0000000021915273 in qtfTclEval(char*, bool, bool) ()
+#61 0x00000000218b496a in qtfsItem::fUpdateVar() ()
+#62 0x00007fc03770ab45 in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#63 0x00007fc036e7d732 in QAbstractButton::clicked(bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#64 0x00007fc036e7d91a in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#65 0x00007fc036e7ecaf in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#66 0x00007fc036e7ee50 in QAbstractButton::mouseReleaseEvent(QMouseEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#67 0x00007fc036f66f9a in QToolButton::mouseReleaseEvent(QMouseEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#68 0x00000000219235c0 in qtfsToolButton::mouseReleaseEvent(QMouseEvent*) ()
+#69 0x00007fc036dccaa6 in QWidget::event(QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#70 0x00007fc036f67034 in QToolButton::event(QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#71 0x00007fc036d8cbef in QApplicationPrivate::notify_helper(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#72 0x00007fc036d955a8 in QApplication::notify(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#73 0x00007fc0376d61fa in QCoreApplication::notifyInternal2(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#74 0x00007fc036d9495e in QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool, bool) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#75 0x00007fc036de6ba7 in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#76 0x00007fc036de9d6c in ?? () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#77 0x00007fc036d8cbef in QApplicationPrivate::notify_helper(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#78 0x00007fc036d953c8 in QApplication::notify(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#79 0x00007fc0376d61fa in QCoreApplication::notifyInternal2(QObject*, QEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#80 0x00007fc037b4bee0 in QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#81 0x00007fc037b4d4e9 in QGuiApplicationPrivate::processWindowSystemEvent(QWindowSystemInterfacePrivate::WindowSystemEvent*) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#82 0x00007fc037b26e1c in QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#83 0x00007fc03bf2e473 in TqEventDispatcher::processBase(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so
+#84 0x00007fc03bf2e4be in TqEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so
+#85 0x00000000363cde71 in Tcl_DoOneEvent ()
+#86 0x00007fc03bf2e50f in TqEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so
+#87 0x00007fc0376d4f5b in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#88 0x00007fc0376dc9ac in QCoreApplication::exec() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#89 0x00007fc03bf2de4a in TqApplication::exec() () from /home/kevinlevin/cadence/DDI231/INNOVUS231/tools.lnx86/innovus/bin/64bit/../../../lib/64bit/libtq.so
+#90 0x000000000e62196c in edi_app_init(Tcl_Interp*) ()
+#91 0x00000000363c860c in Tcl_MainEx ()
+#92 0x00000000078fc384 in main ()
+========================================
+                gdb
+========================================
+Using: gdb
+/home/sh.Yhgl2Q: Permission denied.
+
+*** Memory Usage v#2 (Current mem = 3135.867M, initial mem = 839.773M) ***
+*** Message Summary: 34430 warning(s), 16 error(s)
+
+--- Ending "Innovus" (totcpu=0:01:02, real=0:01:36, mem=3135.9M) ---
